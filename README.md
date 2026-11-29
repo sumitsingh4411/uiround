@@ -12,7 +12,7 @@ Read each question and a short answer here, then solve it on **[UIRound](https:/
 [![Free questions in every track](https://img.shields.io/badge/free-questions%20in%20every%20track-34c759?style=for-the-badge)](https://uiround.com/questions?access=free)
 [![Last commit](https://img.shields.io/github/last-commit/sumitsingh4411/uiround-interview-prep?style=for-the-badge&color=a855f7)](https://github.com/sumitsingh4411/uiround-interview-prep/commits/main)
 
-[**All questions**](all-questions/README.md) &nbsp;·&nbsp; [**Question bank**](https://uiround.com/questions) &nbsp;·&nbsp; [**System design course**](https://uiround.com/system-design) &nbsp;·&nbsp; [**Quiz and flashcards**](https://uiround.com/quiz) &nbsp;·&nbsp; [**Mock interview**](https://uiround.com/mock-interview) &nbsp;·&nbsp; [**Study plans**](https://uiround.com/study-plans) &nbsp;·&nbsp; [**Best prep websites**](https://uiround.com/best-frontend-interview-prep.html)
+[**All questions**](all-questions/README.md) &nbsp;·&nbsp; [**All companies**](companies/README.md) &nbsp;·&nbsp; [**Question bank**](https://uiround.com/questions) &nbsp;·&nbsp; [**System design course**](https://uiround.com/system-design) &nbsp;·&nbsp; [**Quiz and flashcards**](https://uiround.com/quiz) &nbsp;·&nbsp; [**Mock interview**](https://uiround.com/mock-interview) &nbsp;·&nbsp; [**Study plans**](https://uiround.com/study-plans) &nbsp;·&nbsp; [**Best prep websites**](https://uiround.com/best-frontend-interview-prep.html)
 
 </div>
 
@@ -39,6 +39,7 @@ Read each question and a short answer here, then solve it on **[UIRound](https:/
 
 - [How it works](#how-it-works)
 - [All questions, by track](all-questions/README.md)
+- [All 578 companies, A to Z](companies/README.md)
 - [Most asked frontend interview questions](#most-asked-frontend-interview-questions)
 - [Interview questions and answers by topic](#interview-questions-and-answers-by-topic)
 - [Prepare by experience: freshers, SDE-1, SDE-2, SDE-3](#prepare-by-experience)
@@ -137,6 +138,8 @@ How each company runs its frontend interviews, round by round, from public inter
 **Indian product companies and startups:** [Flipkart](https://uiround.com/companies/flipkart) · [Swiggy](https://uiround.com/companies/swiggy) · [Zomato](https://uiround.com/companies/zomato) · [Razorpay](https://uiround.com/companies/razorpay) · [PhonePe](https://uiround.com/companies/phonepe) · [CRED](https://uiround.com/companies/cred) · [Meesho](https://uiround.com/companies/meesho) · [Zepto](https://uiround.com/companies/zepto) · [Myntra](https://uiround.com/companies/myntra) · [Paytm](https://uiround.com/companies/paytm) · [Dream11](https://uiround.com/companies/dream11) · [Groww](https://uiround.com/companies/groww) · [MakeMyTrip](https://uiround.com/companies/makemytrip) · [Media.net](https://uiround.com/companies/media-net) · [Navi](https://uiround.com/companies/navi) · [Zeta](https://uiround.com/companies/zeta)
 
 **IT services and consulting:** [Accenture](https://uiround.com/companies/accenture) · [Capgemini](https://uiround.com/companies/capgemini) · [Cognizant](https://uiround.com/companies/cognizant) · [HCLTech](https://uiround.com/companies/hcltech) · [Infosys](https://uiround.com/companies/infosys) · [TCS](https://uiround.com/companies/tcs) · [Tech Mahindra](https://uiround.com/companies/tech-mahindra) · [Wipro](https://uiround.com/companies/wipro)
+
+These are a few. See **[all 578 companies](companies/README.md)**, grouped and A to Z, each linking to its guide.
 
 ## What you can do on UIRound
 
