@@ -1,0 +1,14 @@
+{
+  "name": "uiround",
+  "description": "UIRound for Claude: frontend interview practice from uiround.com.",
+  "owner": { "name": "UIRound", "url": "https://uiround.com" },
+  "plugins": [
+    {
+      "name": "uiround",
+      "source": "./plugins/uiround",
+      "description": "Search UIRound's frontend interview questions, concept answers and company guides, and read their free content, with a skill for preparing for frontend interviews.",
+      "category": "education",
+      "tags": ["frontend", "interview", "javascript", "react", "system-design"]
+    }
+  ]
+}

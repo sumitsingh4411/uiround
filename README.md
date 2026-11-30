@@ -141,6 +141,21 @@ How each company runs its frontend interviews, round by round, from public inter
 
 These are a few. See **[all 578 companies](companies/README.md)**, grouped and A to Z, each linking to its guide.
 
+## Use UIRound in your AI assistant
+
+UIRound has a read-only connector (an MCP server) at **`https://uiround.com/api/mcp`**. Add it to your AI assistant and it can search UIRound's questions, concept answers and company guides, and show you their free content, with links to solve each question against tests.
+
+- **Claude (claude.ai):** Customize → Connectors → Add → Add custom connector. Name it UIRound, paste `https://uiround.com/api/mcp` and choose **No sign-in**.
+- **Claude skill on its own:** download [frontend-interview-prep.zip](plugins/uiround/frontend-interview-prep.zip) and upload it under Customize → Skills.
+- **Claude Code:** `claude mcp add --transport http uiround https://uiround.com/api/mcp`, or install the plugin, which adds the connector and a frontend-interview skill:
+  ```
+  /plugin marketplace add sumitsingh4411/uiround-interview-prep
+  /plugin install uiround@uiround
+  ```
+- **ChatGPT, Cursor, VS Code and other MCP clients:** add a remote MCP server with the URL `https://uiround.com/api/mcp` (Streamable HTTP, no sign-in).
+
+Try asking: *"Give me 5 medium React questions from UIRound"*, *"How does Flipkart run its frontend interview?"* or *"Explain closures and give me a UIRound question to practise."*
+
 ## What you can do on UIRound
 
 <table>

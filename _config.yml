@@ -62,6 +62,9 @@ defaults:
 
 exclude:
   - .github
+  # The Claude plugin (marketplace, skill and connector settings) is for Claude Code, not the website.
+  - plugins
+  - server.json
   - Gemfile
   - Gemfile.lock
   - vendor

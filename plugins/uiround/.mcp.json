@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "uiround": {
+      "type": "http",
+      "url": "https://uiround.com/api/mcp"
+    }
+  }
+}
