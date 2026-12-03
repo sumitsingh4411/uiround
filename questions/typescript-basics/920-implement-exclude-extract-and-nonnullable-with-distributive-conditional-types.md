@@ -60,4 +60,4 @@ Distribution only happens when the checked type is a bare type parameter. Wrappi
 
 The full answer is free on UIRound: [Implement Exclude, Extract and NonNullable with distributive conditional types](https://uiround.com/questions/implement-exclude-extract-and-nonnullable-with-distributive-conditional-types). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20920%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20920%5D%20).

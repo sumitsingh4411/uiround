@@ -178,4 +178,4 @@ Background sync lets a page ask its service worker to run a task once the device
 
 [Read the full answer](https://uiround.com/answers/what-is-background-sync-in-a-service-worker)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

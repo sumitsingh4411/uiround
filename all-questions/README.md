@@ -41,8 +41,8 @@ Want a shorter list? Start with the [questions asked at the most companies](http
 
 ## By format
 
-- [Frontend coding interview questions](https://uiround.com/questions/coding): Frontend coding interview questions with tests: JavaScript polyfills, debounce and throttle, promises, React hooks and machine coding like autocomplete.
-- [JavaScript output-based interview questions](https://uiround.com/questions/output-based): JavaScript output-based interview questions: predict what event loop, closure, this, hoisting and promise snippets print, checked by running the code.
+- [Frontend coding interview questions](https://uiround.com/questions/coding): Frontend coding and live coding interview questions with tests: polyfills, debounce and throttle, promises, React hooks and UI builds like autocomplete.
+- [Tricky JavaScript output-based interview questions](https://uiround.com/questions/output-based): Tricky JavaScript output questions: predict what event loop, closure, this, hoisting, coercion and promise snippets print, checked by running the code.
 - [Frontend system design interview questions](https://uiround.com/questions/system-design): Frontend system design interview questions: WhatsApp Web, Google Docs, YouTube, a news feed and checkout, with architecture, data models and trade-offs.
 
 ---

@@ -64,4 +64,4 @@ Lower-case everything, `delete` must prune nodes that no longer lead to a word, 
 
 The full answer is free on UIRound: [Implement an autocomplete search engine using a Trie](https://uiround.com/questions/implement-an-autocomplete-search-engine-using-a-trie). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20146%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20146%5D%20).

@@ -106,4 +106,4 @@ Confirm risky-looking lines are actually broken before flagging them; labelling 
 
 The full answer is free on UIRound: [Review a React pull request: find the bugs, security holes, accessibility and performance problems](https://uiround.com/questions/review-a-react-pull-request-find-the-bugs-security-holes-accessibility-and-performance-problems). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20773%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20773%5D%20).

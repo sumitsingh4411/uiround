@@ -56,4 +56,4 @@ Pinia is the official state management library for Vue. A store is a reactive ob
 
 [Read the full answer](https://uiround.com/answers/what-is-pinia-and-how-is-it-different-from-vuex)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

@@ -105,6 +105,15 @@ Hash maps, stacks and object utilities that show up in every warm-up round. Ever
 | [Spell a number in English words: 12345 becomes twelve thousand three hundred forty-five](https://uiround.com/questions/spell-a-number-in-english-words-12345-becomes-twelve-thousand-three-hundred-forty-five) | Easy | Coding | 25 min | Pro |
 | [Write a todos reducer with immutable updates: add, toggle, edit, remove, reorder and clear completed](https://uiround.com/questions/write-a-todos-reducer-with-immutable-updates-add-toggle-edit-remove-reorder-and-clear-completed) | Easy | Coding | 25 min | Pro |
 | [Compose product filters with the Specification pattern: and, or, not and a readable summary](https://uiround.com/questions/compose-product-filters-with-the-specification-pattern-and-or-not-and-a-readable-summary) | Easy | Coding | 25 min | Pro |
+| [Reorder an array in place by a list of new indexes](https://uiround.com/questions/reorder-an-array-in-place-by-a-list-of-new-indexes) | Easy | Coding | 20 min | Pro |
+| [Encode a list of strings into one string and decode it back exactly](https://uiround.com/questions/encode-a-list-of-strings-into-one-string-and-decode-it-back-exactly) | Easy | Coding | 20 min | Pro |
+| [Check whether one person can attend every meeting, and find the first clash](https://uiround.com/questions/check-whether-one-person-can-attend-every-meeting-and-find-the-first-clash) | Easy | Coding | 20 min | Pro |
+| [Find the value closest to a target in a binary search tree, with its floor and ceiling](https://uiround.com/questions/find-the-value-closest-to-a-target-in-a-binary-search-tree-with-its-floor-and-ceiling) | Easy | Coding | 20 min | Pro |
+| [Find the least energy to hop across platforms of different heights, with hops of up to k](https://uiround.com/questions/find-the-least-energy-to-hop-across-platforms-of-different-heights-with-hops-of-up-to-k) | Easy | Coding | 20 min | Pro |
+| [Find the leaders of an array: every value greater than everything to its right](https://uiround.com/questions/find-the-leaders-of-an-array-every-value-greater-than-everything-to-its-right) | Easy | Coding | 15 min | Pro |
+| [Find the first negative number in every window of size k in O(n)](https://uiround.com/questions/find-the-first-negative-number-in-every-window-of-size-k-in-o-n) | Easy | Coding | 20 min | Pro |
+| [Hand out gift boxes to m children so the largest and smallest differ the least](https://uiround.com/questions/hand-out-gift-boxes-to-m-children-so-the-largest-and-smallest-differ-the-least) | Easy | Coding | 15 min | Pro |
+| [Build a phone directory that parses first [middle] last, number lines and looks up numbers by last name](https://uiround.com/questions/build-a-phone-directory-that-parses-first-middle-last-number-lines-and-looks-up-numbers-by-last-name) | Easy | Coding | 20 min | Pro |
 
 ---
 

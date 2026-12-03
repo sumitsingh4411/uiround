@@ -93,4 +93,4 @@ A flex item will not shrink below its content width while overflow is visible, s
 
 The full answer is free on UIRound: [Truncate text with an ellipsis on one line and clamp it to three lines](https://uiround.com/questions/truncate-text-with-an-ellipsis-on-one-line-and-clamp-it-to-three-lines). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20957%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20957%5D%20).

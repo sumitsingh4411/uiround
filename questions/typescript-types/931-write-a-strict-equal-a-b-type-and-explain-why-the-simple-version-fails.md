@@ -63,4 +63,4 @@ Do not put A or B alone on the left of extends. That makes the check distribute 
 
 The full answer is free on UIRound: [Write a strict Equal<A, B> type and explain why the simple version fails](https://uiround.com/questions/write-a-strict-equal-a-b-type-and-explain-why-the-simple-version-fails). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20931%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20931%5D%20).

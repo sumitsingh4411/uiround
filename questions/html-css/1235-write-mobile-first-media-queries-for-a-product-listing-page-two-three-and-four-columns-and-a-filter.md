@@ -116,4 +116,4 @@ Use `minmax(0, 1fr)` for the columns, or one long product name stretches its col
 
 The full answer is free on UIRound: [Write mobile-first media queries for a product listing page: two, three and four columns and a filter sidebar](https://uiround.com/questions/write-mobile-first-media-queries-for-a-product-listing-page-two-three-and-four-columns-and-a-filter). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%201235%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%201235%5D%20).

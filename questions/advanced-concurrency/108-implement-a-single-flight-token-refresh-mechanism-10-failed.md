@@ -56,4 +56,4 @@ A request that failed with an already replaced token retries without refreshing.
 
 The full answer is free on UIRound: [Implement a single-flight token refresh mechanism: 10 failed requests trigger only one refresh, followed by safe retries](https://uiround.com/questions/implement-a-single-flight-token-refresh-mechanism-10-failed). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20108%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20108%5D%20).

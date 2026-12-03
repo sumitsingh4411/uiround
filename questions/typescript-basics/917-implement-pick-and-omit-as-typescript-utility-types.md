@@ -56,4 +56,4 @@ Keep `readonly` and `?` modifiers: map over `keyof T` itself (a homomorphic mapp
 
 The full answer is free on UIRound: [Implement Pick and Omit as TypeScript utility types](https://uiround.com/questions/implement-pick-and-omit-as-typescript-utility-types). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20917%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20917%5D%20).

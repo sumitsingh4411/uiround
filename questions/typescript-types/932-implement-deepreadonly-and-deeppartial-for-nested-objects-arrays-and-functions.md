@@ -59,4 +59,4 @@ A function type is also an object, and mapping over it gives an empty object typ
 
 The full answer is free on UIRound: [Implement DeepReadonly and DeepPartial for nested objects, arrays and functions](https://uiround.com/questions/implement-deepreadonly-and-deeppartial-for-nested-objects-arrays-and-functions). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20932%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20932%5D%20).

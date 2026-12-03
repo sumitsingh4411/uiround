@@ -57,4 +57,4 @@ Plain values count as settled, so wrap with `Promise.resolve`. With an empty inp
 
 The full answer is free on UIRound: [Implement Promise.race()](https://uiround.com/questions/implement-promise-race). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%2038%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%2038%5D%20).

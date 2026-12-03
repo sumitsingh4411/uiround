@@ -61,4 +61,4 @@ Index in `moveCard` is counted after removal, and moving under yourself or a des
 
 The full answer is free on UIRound: [Build a Trello-like Kanban app supporting nested cards, drag-and-drop, undo/redo, and persistence](https://uiround.com/questions/build-a-trello-like-kanban-app-supporting-nested-cards-drag). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20145%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20145%5D%20).

@@ -55,4 +55,4 @@ Use `Array.isArray`, not `typeof`, so strings and array-likes stay intact. Skip 
 
 The full answer is free on UIRound: [Implement a function to flatten a nested array](https://uiround.com/questions/implement-a-function-to-flatten-a-nested-array). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%208%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%208%5D%20).

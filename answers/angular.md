@@ -56,4 +56,4 @@ Dependency injection (DI) in Angular means a class asks for what it needs, such 
 
 [Read the full answer](https://uiround.com/answers/what-is-dependency-injection-in-angular)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

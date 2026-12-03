@@ -98,6 +98,7 @@ Traverse, query and wire up the DOM without a framework. Every question in UIRou
 | [Implement Testing Library's getByText and getByLabelText: text normalisation, matchers and helpful errors](https://uiround.com/questions/implement-testing-librarys-getbytext-and-getbylabeltext-text-normalisation-matchers-and-helpful-errors) | Easy | Coding | 35 min | Pro |
 | [Implement userEvent.click() and hover(): the pointer and mouse event sequence, focus, labels and disabled elements](https://uiround.com/questions/implement-userevent-click-and-hover-the-pointer-and-mouse-event-sequence-focus-labels-and-disabled-elements) | Easy | Coding | 35 min | Pro |
 | [Audit a page for DOM security mistakes: inline handlers, javascript: URLs, reverse tabnabbing, iframe sandboxes and HTTP forms](https://uiround.com/questions/audit-a-page-for-dom-security-mistakes-inline-handlers-javascript-urls-reverse-tabnabbing-iframe-sandboxes-and-http-forms) | Easy | Coding | 30 min | Pro |
+| [Bind an object property to an input both ways, without a framework](https://uiround.com/questions/bind-an-object-property-to-an-input-both-ways-without-a-framework) | Easy | Coding | 25 min | Pro |
 
 ---
 

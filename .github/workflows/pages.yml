@@ -1,4 +1,4 @@
-# Publishes README.md and the Markdown files beside it to https://sumitsingh4411.github.io/uiround-interview-prep/
+# Publishes README.md and the Markdown files beside it to https://sumitsingh4411.github.io/uiround/
 # Needs Settings → Pages → Source: "GitHub Actions" (one time).
 name: Publish the site
 

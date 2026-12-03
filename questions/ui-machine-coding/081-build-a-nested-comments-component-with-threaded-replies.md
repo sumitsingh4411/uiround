@@ -162,4 +162,4 @@ The count in `Hide replies (n)` includes all nested replies, not just direct one
 
 The full answer is free on UIRound: [Build a nested comments component with threaded replies](https://uiround.com/questions/build-a-nested-comments-component-with-threaded-replies). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%2081%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%2081%5D%20).

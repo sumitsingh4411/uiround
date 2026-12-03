@@ -63,4 +63,4 @@ Clamp the range to `0..items.length - 1`, position rows absolutely at `index * i
 
 The full answer is free on UIRound: [Implement a virtualized list rendering 100,000 items efficiently](https://uiround.com/questions/implement-a-virtualized-list-rendering-100-000-items). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%2075%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%2075%5D%20).

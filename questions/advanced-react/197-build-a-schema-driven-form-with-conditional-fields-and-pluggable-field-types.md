@@ -94,4 +94,4 @@ Errors appear only after first submit, then live. Hidden fields are neither vali
 
 The full answer is free on UIRound: [Build a schema-driven form with conditional fields and pluggable field types](https://uiround.com/questions/build-a-schema-driven-form-with-conditional-fields-and-pluggable-field-types). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20197%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20197%5D%20).

@@ -83,4 +83,4 @@ Cache the selection per state object and compare with `isEqual`, otherwise a sel
 
 The full answer is free on UIRound: [Implement a fine-grained external state store using useSyncExternalStore without tearing](https://uiround.com/questions/implement-a-fine-grained-external-state-store-using). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20113%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20113%5D%20).

@@ -199,6 +199,10 @@ Design the frontends of WhatsApp, Docs, YouTube, Sheets and more. Every question
 | [Design MakeMyTrip flight search: the search form, a fare calendar, filters and sort, and fares that change at checkout](https://uiround.com/questions/design-makemytrip-flight-search-the-search-form-a-fare-calendar-filters-and-sort) | Hard | System design | 55 min | Pro |
 | [Design a Stack Overflow question page: a markdown editor with preview, code highlighting, voting, accepted answers and SEO](https://uiround.com/questions/design-a-stack-overflow-question-page-a-markdown-editor-with-preview-code-highlighting-voting) | Hard | System design | 55 min | Pro |
 | [Design a Trello board: lists and cards with drag and drop, a card details modal, live teammate updates and offline edits](https://uiround.com/questions/design-a-trello-board-lists-and-cards-with-drag-and-drop-a-card-details-modal) | Hard | System design | 55 min | Pro |
+| [Design Google Maps on the web: map tiles, pan and zoom, viewport loading, search and directions](https://uiround.com/questions/design-google-maps-on-the-web-map-tiles-pan-and-zoom-viewport-loading-search-and-directions) | Hard | System design | 60 min | Pro |
+| [Design a server-driven home page like Swiggy or Flipkart: widget layouts from the server, personalisation and caching](https://uiround.com/questions/design-a-server-driven-home-page-like-swiggy-or-flipkart-widget-layouts-from-the-server-personalisation-and-caching) | Hard | System design | 55 min | Pro |
+| [Design an admin panel generator like React-Admin or Retool: resource schemas, generated list and edit views, permissions](https://uiround.com/questions/design-an-admin-panel-generator-like-react-admin-or-retool-resource-schemas-generated-list-and-edit-views-permissions) | Hard | System design | 55 min | Pro |
+| [Design a ChatGPT-style streaming chat UI: token streaming, stop and retry, errors mid-stream and minimal re-renders](https://uiround.com/questions/design-a-chatgpt-style-streaming-chat-ui-token-streaming-stop-and-retry-errors-mid-stream-and-minimal-re-renders) | Hard | System design | 55 min | Pro |
 
 ---
 

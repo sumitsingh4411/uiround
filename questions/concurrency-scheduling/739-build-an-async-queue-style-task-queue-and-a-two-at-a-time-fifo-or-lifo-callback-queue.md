@@ -91,4 +91,4 @@ Keep a waiting list and a running count; a scheduler starts tasks while running 
 
 The full answer is free on UIRound: [Build an async.queue-style task queue and a two-at-a-time FIFO or LIFO callback queue](https://uiround.com/questions/build-an-async-queue-style-task-queue-and-a-two-at-a-time-fifo-or-lifo-callback-queue). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20739%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20739%5D%20).

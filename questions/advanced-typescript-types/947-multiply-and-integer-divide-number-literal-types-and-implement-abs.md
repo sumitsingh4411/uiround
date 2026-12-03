@@ -67,4 +67,4 @@ Dividing by zero would remove an empty block forever, so check for 0 first. Keep
 
 The full answer is free on UIRound: [Multiply and integer-divide number literal types, and implement Abs](https://uiround.com/questions/multiply-and-integer-divide-number-literal-types-and-implement-abs). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20947%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20947%5D%20).

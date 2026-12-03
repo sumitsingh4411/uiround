@@ -92,4 +92,4 @@ Test the behaviour users depend on, weighted by how much it would hurt if it bro
 
 [Read the full answer](https://uiround.com/answers/what-should-you-test-in-a-frontend-app)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

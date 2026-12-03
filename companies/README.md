@@ -1,13 +1,13 @@
-# Frontend interview questions by company: 578 companies
+# Frontend interview questions by company: 605 companies
 
-How 578 companies run their frontend interviews, round by round, from public interview reports. Each company links to its guide on [UIRound](https://uiround.com/companies): the usual loop, what every round tests, how to prepare, and questions to practise with real tests in the browser.
+How 605 companies run their frontend interviews, round by round, from public interview reports. Each company links to its guide on [UIRound](https://uiround.com/companies): the usual loop, what every round tests, how to prepare, and questions to practise with real tests in the browser.
 
 Looking for one company? Search this page (Ctrl+F or ⌘F) or [browse and filter them on UIRound](https://uiround.com/companies).
 
-- [FAANG and big tech](#faang-and-big-tech): 52 companies
-- [Global scale-ups](#global-scale-ups): 344 companies
-- [Indian product companies and startups](#indian-product-companies-and-startups): 111 companies
-- [IT services and consulting](#it-services-and-consulting): 71 companies
+- [FAANG and big tech](#faang-and-big-tech): 59 companies
+- [Global scale-ups](#global-scale-ups): 357 companies
+- [Indian product companies and startups](#indian-product-companies-and-startups): 117 companies
+- [IT services and consulting](#it-services-and-consulting): 72 companies
 
 Not sure where to start? Start with the [Must-solve 150](https://uiround.com/must-solve), the tasks reported most often in real interviews, or see [all questions, by track](../all-questions/README.md).
 
@@ -15,6 +15,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 
 | Company | Roles | Rounds |
 | --- | --- | --- |
+| [Activision Blizzard](https://uiround.com/companies/activision-blizzard) | Senior Software Engineer II, Web (Ecommerce), Software Engineer, Web (Ecommerce), Web Application Software Engineer, Senior Front-End Software Engineer | 5 |
 | [Adobe](https://uiround.com/companies/adobe) | MTS-1, MTS-2, CS-1 (Computer Scientist) | 7 |
 | [Airbnb](https://uiround.com/companies/airbnb) | Frontend Engineer, Senior Frontend Engineer, Staff Frontend Engineer | 7 |
 | [Amazon](https://uiround.com/companies/amazon) | Front-End Engineer I, Front-End Engineer II, Senior Front-End Engineer | 6 |
@@ -30,6 +31,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Dell Technologies](https://uiround.com/companies/dell-technologies) | Software Engineer 2, Software Senior Engineer, Front End Developer, Principal Front End Developer | 5 |
 | [eBay](https://uiround.com/companies/ebay) | MTS-1 / MTS-2 Software Engineer, Sr. MTS, Software Engineer - FullStack, Senior Front End Developer, Front End Engineer | 5 |
 | [Electronic Arts](https://uiround.com/companies/electronic-arts) | Software Engineer II (Frontend), Software Engineer III, Fullstack (React and Node), Software Development Engineer 2 | 6 |
+| [Epic Games](https://uiround.com/companies/epic-games) | Web Engineer, Senior Web Engineer, Front End Web Engineer, Web Engineer Intern | 5 |
 | [Google](https://uiround.com/companies/google) | L3, L4, L5 | 7 |
 | [Google DeepMind](https://uiround.com/companies/google-deepmind) | Software Engineer, Staff Software Engineer (Gemini Web), Member of Technical Staff, AI Studio | 5 |
 | [HP](https://uiround.com/companies/hp) | Software Development Engineer, Frontend, Software Engineer (campus intern to full time), Senior Full Stack Developer, HP Wolf Security | 4 |
@@ -58,15 +60,20 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [SAP Labs](https://uiround.com/companies/sap-labs) | Front end developer, UI developer, Developer (JavaScript and UI), Full stack developer, Intern (campus) | 4 |
 | [Shopee (Sea)](https://uiround.com/companies/shopee) | Frontend Engineer, Senior Frontend Engineer, Software Engineer, Product Engineer, Frontend Focused (Sea) | 5 |
 | [Siemens](https://uiround.com/companies/siemens) | Frontend Developer, UI Developer (Angular), Senior Frontend Developer, Full Stack Developer | 5 |
+| [Slack](https://uiround.com/companies/slack) | Frontend Engineer, Senior Frontend Software Engineer, Staff Software Engineer, Frontend Infrastructure, Senior Staff Software Engineer, Slack Front End Infrastructure | 6 |
 | [Snap](https://uiround.com/companies/snap) | Software Engineer, Full Stack, Level 4, Software Engineer, Full Stack, Level 5, Frontend Engineer, Staff Full Stack Engineer | 6 |
 | [Sony](https://uiround.com/companies/sony) | Junior Frontend Developer (Sony India Software Centre), Software Engineer (Sony India Software Centre), Front End Software Engineer (PlayStation), Software Engineer II, React Native (PlayStation) | 6 |
 | [Target](https://uiround.com/companies/target) | UI Engineer, Lead Engineer - UI, Engineer (L4), Sr Fullstack Engineer | 5 |
 | [Tencent](https://uiround.com/companies/tencent) | Front-end Development Engineer (IEG, Shenzhen), Full Stack Development Engineer (Tencent Docs editor, CSIG), Frontend Development Intern (WXG), Senior Web Front-End Development Engineer (Overseas IT, Singapore) | 5 |
 | [Tesla](https://uiround.com/companies/tesla) | Sr. Web Frontend Software Engineer, Sr. Software Engineer, Frontend (Vehicle Delivery Digital Experience), Full Stack Engineer (Autopilot), New Grad, Front-End Software Engineer (Pune) | 6 |
+| [TikTok](https://uiround.com/companies/tiktok) | Frontend Software Engineer - Ads Interface & Platform, Frontend Engineer, Front End Developer, Frontend Software Engineer (General Hire) | 7 |
 | [TSMC](https://uiround.com/companies/tsmc) | IT Engineer (Taiwan), IT Front-End Developer (Taiwan), Fullstack Software Engineer (TSMC Arizona, Phoenix) | 5 |
+| [Twitch](https://uiround.com/companies/twitch) | Software Engineer I - Community Growth, Software Engineer I - Engagement Growth, Software Engineer I, Commerce, Full Stack Engineer | 6 |
 | [Uber](https://uiround.com/companies/uber) | Software Engineer I (L3), Software Engineer II (L4), Senior Software Engineer (L5) | 7 |
+| [Unity](https://uiround.com/companies/unity) | Senior Frontend Engineer, Sr. Full Stack Engineer, Unified Ads Platform, Software Developer, Unity Dashboard Conversion, Software Engineering Manager, Web Platform | 5 |
 | [VMware (Broadcom)](https://uiround.com/companies/vmware) | Member of Technical Staff (MTS-2, MTS-3), Staff Engineer, UI, Senior JavaScript Engineer, Staff Software Engineer, VCF | 5 |
 | [Walmart Global Tech](https://uiround.com/companies/walmart) | Software Engineer III (SDE-2), Senior Software Engineer (SDE-3) | 5 |
+| [X (formerly Twitter)](https://uiround.com/companies/x-twitter) | Sr. Web Engineer (X), Product Web Engineer, Senior JavaScript Engineer (Twitter, 2022), Full Stack Engineer | 5 |
 
 ## Global scale-ups
 
@@ -97,6 +104,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Asana](https://uiround.com/companies/asana) | Software Engineer, Product, Fullstack Engineer, Senior Software Engineer | 5 |
 | [ASOS](https://uiround.com/companies/asos) | Software Engineer, Senior Software Engineer, Web Developer, Associate Software Engineer | 3 |
 | [Auto1 Group](https://uiround.com/companies/auto1-group) | Software Engineer, Front End, Senior JavaScript Engineer, Frontend Site Reliability Engineer, Team Lead React Native Engineer | 4 |
+| [Automattic](https://uiround.com/companies/automattic) | JavaScript Engineer, Software Engineer, Senior Software Engineer | 5 |
 | [Babbel](https://uiround.com/companies/babbel) | Frontend Engineer, Front End Developer, Senior Fullstack Engineer, Full Stack Engineer | 5 |
 | [Back Market](https://uiround.com/companies/back-market) | Experienced Frontend Engineer, Senior Software Engineer, Experienced Software Engineer, Frontend Engineer Intern | 6 |
 | [Barclays](https://uiround.com/companies/barclays) | Full Stack Developer (Java and React or Angular), Senior Full Stack Developer, Frontend Developer, Senior UI Developer | 5 |
@@ -120,6 +128,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Cabify](https://uiround.com/companies/cabify) | Senior Software Engineer, Full-stack Engineer, Senior Front-end Engineer, Senior Site Reliability Engineer | 4 |
 | [Calendly](https://uiround.com/companies/calendly) | Senior Full Stack Engineer, Website Development, Software Engineer, Senior Software Engineer | 6 |
 | [Canva](https://uiround.com/companies/canva) | Frontend Engineer, Software Engineer (Frontend), Senior Frontend Engineer | 5 |
+| [Careem](https://uiround.com/companies/careem) | Frontend Engineer, Software Engineer II, Senior Software Engineer, Staff Full Stack Engineer | 5 |
 | [Carousell](https://uiround.com/companies/carousell) | Senior Frontend Engineer, Software Engineer, Frontend Web, Software Engineer II, Lead Software Engineer (Bengaluru) | 5 |
 | [Carta](https://uiround.com/companies/carta) | Front End Engineer II, Senior Software Engineer II, Investors, Staff Software Engineer, Investors | 5 |
 | [Catawiki](https://uiround.com/companies/catawiki) | Frontend Engineer, Senior Frontend Engineer, Backend Engineer, Senior Software Engineer | 5 |
@@ -128,6 +137,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Check Point](https://uiround.com/companies/check-point) | Frontend Developer, Junior Full Stack Developer, Full Stack Tech Lead (Email Security), Software Developer, AI Security | 4 |
 | [CHECK24](https://uiround.com/companies/check24) | Full-Stack Entwickler (Fokus Frontend), Senior Fullstack Software Engineer, Junior Fullstack Developer, Frontend Developer | 4 |
 | [Checkout.com](https://uiround.com/companies/checkout-com) | Front End Software Engineer, Senior Frontend Engineer, Software Engineer, Senior Software Engineer | 5 |
+| [Chewy](https://uiround.com/companies/chewy) | Software Engineer I, Software Engineer II, Senior Software Engineer, Front End | 6 |
 | [Chime](https://uiround.com/companies/chime) | Software Engineer, Growth (full stack), Senior Software Engineer, Growth, Software Engineer, Membership Experience | 5 |
 | [Citi](https://uiround.com/companies/citi) | Java Full Stack Developer (React or Angular), Full Stack Angular UI Developer, Senior UI Lead (Vice President), Apps Dev Programmer Analyst (C10/C11) | 5 |
 | [Cleo](https://uiround.com/companies/cleo) | Frontend Engineer (React/React Native), Staff Frontend Engineer, Backend Engineer (Ruby), Staff Engineer | 4 |
@@ -157,6 +167,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [DBS Bank](https://uiround.com/companies/dbs-bank) | Frontend Developer (React Micro-Frontend), Consumer Banking Group Technology, Application Developer (Fullstack with Angular/ReactJS), React Js Developer, Full Stack Developer | 6 |
 | [Deel](https://uiround.com/companies/deel) | Frontend Engineer, React.js, Senior Frontend Engineer, Backend Engineer | 5 |
 | [DeepL](https://uiround.com/companies/deepl) | Software Engineer, Full-Stack, Senior Full Stack Engineer, Frontend Engineer, Senior Software Engineer | 5 |
+| [Deliveroo](https://uiround.com/companies/deliveroo) | Senior Software Engineer, Frontend, Software Engineer II (Full-Stack), Senior Software Engineer (Full-Stack), Staff Software Engineer, Full-Stack | 5 |
 | [Delivery Hero](https://uiround.com/companies/delivery-hero) | Software Engineer (React), Senior Software Engineer, ReactJS, Senior Fullstack Software Engineer, Software Engineer II | 6 |
 | [DeNA](https://uiround.com/companies/dena) | Software Engineer, New Graduate (Engineer course), Web Frontend Engineer, Pococha (Live community), Server-side Engineer | 5 |
 | [Descript](https://uiround.com/companies/descript) | Software Engineer, Product, Senior Frontend Engineer, Software Engineer, Infrastructure | 5 |
@@ -208,6 +219,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Grab](https://uiround.com/companies/grab) | Software Engineer, Full Stack (G3), Senior Software Engineer, Fullstack (G4), Senior Software Engineer, Fullstack - Web Platform | 6 |
 | [Grafana Labs](https://uiround.com/companies/grafana-labs) | Senior Frontend Engineer, Senior Full Stack Engineer (TypeScript, React and Go), Staff Front End Engineer, Senior Backend Engineer | 5 |
 | [Grammarly](https://uiround.com/companies/grammarly) | Software Engineer, Front-End, Software Engineer, Full-Stack, Senior Front-End Software Engineer | 4 |
+| [Grubhub](https://uiround.com/companies/grubhub) | Software Engineer II, Senior Software Engineer, Senior Web Engineer, Senior Frontend Engineer | 6 |
 | [GTBank](https://uiround.com/companies/gtbank) | Frontend Developer (HabariPay), Node.js Back-end Developer (HabariPay), IT Engineer, Entry Level Programme (graduate trainee) | 6 |
 | [Gusto](https://uiround.com/companies/gusto) | Software Engineer (full stack, Ruby on Rails and React), Staff Software Engineer, Core Products, Staff Software Engineer, HR Experience | 6 |
 | [HashiCorp](https://uiround.com/companies/hashicorp) | Frontend Engineer II, Senior Frontend Engineer, HashiCorp Vault, Senior Software Engineer, HashiCorp Radar, Software Development Engineer, Frontend | 6 |
@@ -250,6 +262,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Lovable](https://uiround.com/companies/lovable) | Software Engineer, Product, Fullstack Engineer, Cloud & App Hosting, Staff / Principal Design Engineer, Web, Growth Engineer | 5 |
 | [Lowe's](https://uiround.com/companies/lowes) | Software Engineer (Java, Spring Boot, Microservices, ReactJS), Senior Software Engineer, Associate Software Engineer, Software Engineer - Full Stack (US) | 6 |
 | [Lucid Software](https://uiround.com/companies/lucid-software) | Software Engineer, Sr. Software Engineer, Software Engineer Intern | 5 |
+| [Lululemon](https://uiround.com/companies/lululemon) | Senior Engineer I, Frontend, Senior Software Engineer, Staff Software Engineer, Checkout and Post Purchase Web Experiences, Staff Software Engineer, Digital Engineering | 4 |
 | [Macquarie Group](https://uiround.com/companies/macquarie) | UI Engineer (Angular, Sydney), Senior Frontend Engineer (Banking and Financial Services), Full Stack Developer (Python and React), Executive or Manager, Full Stack Developer (Gurugram, Hyderabad) | 6 |
 | [Maersk](https://uiround.com/companies/maersk) | Software Engineer (JL3), Senior Software Engineer, Full Stack Developer (campus) | 6 |
 | [Magalu](https://uiround.com/companies/magalu) | Desenvolvedor(a) Frontend Pleno (React), Front End Developer, Junior Developer, Desenvolvedor(a) Backend Pleno and Sênior (Java or Node.js) | 5 |
@@ -268,6 +281,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [MongoDB](https://uiround.com/companies/mongodb) | Software Engineer 3, Senior Software Engineer, Software Engineer, Developer Tools (full stack), Software Engineering Intern | 6 |
 | [Monzo](https://uiround.com/companies/monzo) | Web Engineer, Senior Web Engineer, Full Stack Engineer, Software Engineer III | 5 |
 | [Morgan Stanley](https://uiround.com/companies/morgan-stanley) | Senior Software Engineer (frontend), Senior frontend developer, Angular developer, Front end developer | 5 |
+| [Mozilla](https://uiround.com/companies/mozilla) | Frontend Engineer, Senior Software Engineer, Staff Full Stack Engineer | 6 |
 | [MTN Group](https://uiround.com/companies/mtn) | Engineer - Solution Developer (MoMo PSB), Software Engineer (MTN Nigeria), Software Developer, MoMo TechSpark Graduate Programme | 6 |
 | [N26](https://uiround.com/companies/n26) | Senior Fullstack Engineer, Senior Software Engineer, Frontend Developer, Senior Backend Engineer | 5 |
 | [Navan](https://uiround.com/companies/navan) | Senior Software Engineer (Bengaluru), Senior Full Stack Engineer, Staff Software Engineer, Enterprise (Bengaluru), Senior Frontend Engineer | 5 |
@@ -275,6 +289,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [NetApp](https://uiround.com/companies/netapp) | MTS-3 Software Engineer (UI), Full Stack Developer (Angular, Spring Boot), Software Engineer (React), SDE-1 / MTS-2 | 5 |
 | [New Relic](https://uiround.com/companies/new-relic) | Software Engineer 1, Frontend (React), Software Engineer 2 (full stack), Senior Software Engineer (P3), Lead Frontend Engineer | 5 |
 | [Nextdoor](https://uiround.com/companies/nextdoor) | Software Engineer, Frontend, Senior Software Engineer, Software Engineer New Grad, Senior Staff Software Engineer | 5 |
+| [Nike](https://uiround.com/companies/nike) | Software Engineer I, Software Engineer II, Software Engineer III, Senior Software Engineer, UI | 5 |
 | [Nium](https://uiround.com/companies/nium) | Associate Software Engineer, SDE-1, SDE II (Frontend), Senior Software Engineer | 5 |
 | [Noon](https://uiround.com/companies/noon) | Software Development Engineer 2 (Frontend), Software Development Engineer I (Frontend), Software Development Engineer - React Native, Senior Software Engineer | 5 |
 | [Notion](https://uiround.com/companies/notion) | Software Engineer, Collections Experience, Software Engineer, Web Infrastructure, Software Engineering Intern, Frontend | 7 |
@@ -296,6 +311,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [PayFit](https://uiround.com/companies/payfit) | Senior Software Engineer, Front-end Framework, Software Engineer, Frontend focus Full-stack, Senior Software Engineer, Intermediate Software Engineer | 5 |
 | [PayPay](https://uiround.com/companies/paypay) | Frontend Engineer (Tokyo), Frontend Engineer, PayPay Bank, Backend Engineer (PayPay India, Gurugram), Software Engineer | 5 |
 | [PedidosYa](https://uiround.com/companies/pedidosya) | Software Engineer Backend II, Sr Software Engineer Backend, Sr Software Engineer Android, Software Engineer iOS | 6 |
+| [Peloton](https://uiround.com/companies/peloton) | Senior Software Engineer - Web Platform, Senior Frontend Engineer, Front End Engineer, Sr. Software Engineer (e-commerce) | 4 |
 | [Pennylane](https://uiround.com/companies/pennylane) | Frontend Engineer (React), Fullstack Software Engineer (Ruby on Rails / React), Senior Fullstack Software Engineer, Software Engineer | 4 |
 | [Perk (TravelPerk)](https://uiround.com/companies/perk) | Senior Frontend Engineer, Senior Software Engineer, Staff Software Engineer, Software Engineer | 6 |
 | [Perplexity](https://uiround.com/companies/perplexity) | Member of Technical Staff (Software Engineer, Experience), Member of Technical Staff (Software Engineer, Design System), Frontend Developer, Full Stack Engineer | 6 |
@@ -315,6 +331,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Ramp](https://uiround.com/companies/ramp) | Software Engineer, Frontend, Senior Frontend Engineer, Software Engineer, Fullstack, Senior Design Systems Engineer | 6 |
 | [Rappi](https://uiround.com/companies/rappi) | Software Engineer Frontend I (Aliados project), Software Engineer Frontend III, Senior Software Engineer Full Stack II, Frontend Developer | 5 |
 | [REA Group](https://uiround.com/companies/rea-group) | Engineer - Fullstack, Senior Software Engineer, Lead Software Engineer, Senior Lead Engineer - Full Stack | 4 |
+| [Remote](https://uiround.com/companies/remote) | Frontend Engineer, Senior Frontend Engineer, Senior Frontend Engineer (Website & SEO), Engineering Team Leader | 5 |
 | [Replit](https://uiround.com/companies/replit) | Senior Software Engineer, Replit Cloud (TypeScript, React, Go), Product Engineer, Software Engineer, Engineering Manager, UX | 5 |
 | [Retool](https://uiround.com/companies/retool) | Frontend Software Engineer, Software Engineer, Software Engineer, New Grad | 4 |
 | [Revolut](https://uiround.com/companies/revolut) | Software Engineer (Frontend), Senior Frontend Engineer, Graduate Programme: Software Engineer (Frontend) | 6 |
@@ -347,7 +364,9 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Smartsheet](https://uiround.com/companies/smartsheet) | Software Engineer, Full Stack (Bangalore), Senior Software Engineer (Bangalore), Software Engineer II, Full Stack (US remote) | 5 |
 | [Snowflake](https://uiround.com/companies/snowflake) | Software Engineer (Frontend), Senior Software Engineer, Full-Stack Engineer | 8 |
 | [Societe Generale](https://uiround.com/companies/societe-generale) | Specialist Software Engineer (Java full stack), Specialist Software Engineer (.NET and Angular), Senior Software Engineer, Software Engineer (campus) | 4 |
+| [SoFi](https://uiround.com/companies/sofi) | Frontend Engineer, Senior Frontend Engineer, Senior Frontend Engineer, Member AI Features, Senior Frontend Engineer: Crypto & Invest | 5 |
 | [SoundCloud](https://uiround.com/companies/soundcloud) | Senior Web Engineer, Staff Frontend Engineer, Frontend Software Engineer, Senior Software Engineer | 6 |
+| [Sourcegraph](https://uiround.com/companies/sourcegraph) | Software Engineer - Frontend, Software Engineer, Software Engineer - Platform (IC3) | 6 |
 | [SpaceX](https://uiround.com/companies/spacex) | Software Engineer, Starlink UXSW (TypeScript and React), Full Stack Software Engineer (Starlink), Senior Frontend Software Engineer | 6 |
 | [Spotify](https://uiround.com/companies/spotify) | Web Engineer, Frontend Engineer, Senior Web Engineer, Fullstack Engineer | 6 |
 | [Sprinklr](https://uiround.com/companies/sprinklr) | Frontend Engineer / Product Engineer, Senior Product Engineer (Frontend) | 4 |
@@ -412,6 +431,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Xero](https://uiround.com/companies/xero) | Software Engineer (intermediate and senior), Senior Front-End Engineer (XUI design system), Lead Engineer, Front End (React), Graduate Engineer | 5 |
 | [Yelp](https://uiround.com/companies/yelp) | Full Stack Engineer, Front End Engineer, Software Engineer (IC2, IC3), Entry Level Software Engineer - Full Stack | 5 |
 | [Zalando](https://uiround.com/companies/zalando) | Senior Frontend Engineer, Frontend Software Engineer, Full-Stack/Frontend Software Engineer, Software Engineer | 6 |
+| [Zendesk](https://uiround.com/companies/zendesk) | Software Engineer, Senior Software Engineer, Staff Software Engineer, Software Engineer Intern | 6 |
 | [Zillow](https://uiround.com/companies/zillow) | Software Development Engineer, Fullstack, Frontend Engineer (Mexico City), Principal Software Development Engineer, Design Systems (Web) | 4 |
 | [Zoom](https://uiround.com/companies/zoom) | Software Engineer, Frontend Software Engineer, WebRTC Video Engineer | 4 |
 | [Zopa](https://uiround.com/companies/zopa) | Software Engineer, Senior Software Engineer, Frontend Engineer, Java/Kotlin Software Engineer | 5 |
@@ -424,12 +444,14 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Acko](https://uiround.com/companies/acko) | SDE-2 (frontend-heavy full stack), Full-stack engineer (frontend-heavy), UI Developer | 5 |
 | [Airtel](https://uiround.com/companies/airtel) | Senior Software Engineer (frontend), React developer, SDE (campus, X Labs and Wynk), Senior full-stack engineer | 5 |
 | [Angel One](https://uiround.com/companies/angel-one) | SDE-2 (Frontend), Frontend Developer II, Software Developer (React), SDE-3 (Frontend) | 4 |
+| [Ather Energy](https://uiround.com/companies/ather-energy) | Software Engineer, Full Stack Developer, Application Developer | 4 |
 | [Atlan](https://uiround.com/companies/atlan) | Frontend engineering intern, Senior frontend engineer, SDE-2, SDE intern | 4 |
 | [Bajaj Finserv](https://uiround.com/companies/bajaj-finserv) | Software Engineer (Angular, Consumer App and website), Senior Software Engineer (React and Next.js), Front end Developer, Full Stack Engineer (campus) | 5 |
 | [BharatPe](https://uiround.com/companies/bharatpe) | Frontend Developer, Senior Frontend Engineer, SDE-1, SDE-2, SDE-3 (Tech Lead) | 3 |
 | [BigBasket](https://uiround.com/companies/bigbasket) | Software Engineer I (Python), Software Engineer 2, Senior Software Engineer, Front End Developer | 5 |
 | [Blinkit](https://uiround.com/companies/blinkit) | SDE-1 Frontend, SDE-1, SDE-2 | 4 |
 | [BrowserStack](https://uiround.com/companies/browserstack) | Frontend developer, SDE-1, SDE-2, Senior SDE | 5 |
+| [BYJU'S](https://uiround.com/companies/byjus) | Front End Developer, Senior Front End Developer, Software Developer, Associate Software Engineer, Senior Software Engineer | 4 |
 | [Capillary Technologies](https://uiround.com/companies/capillary) | SDE I (React/Node.js, full stack), SDE 2, Senior Software Engineer, Software Developer Intern | 5 |
 | [CarDekho](https://uiround.com/companies/cardekho) | Software Engineer, Software Development Engineer II, Senior Software Engineer, Frontend, Full Stack Developer | 4 |
 | [Cars24](https://uiround.com/companies/cars24) | SDE-1 Frontend, Software Engineer 2 (Frontend), Frontend Engineer, SDE-1 React Native | 4 |
@@ -437,6 +459,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Chargebee](https://uiround.com/companies/chargebee) | SDE-1, Software Engineer, SDE intern (campus), Full-stack engineer with React | 4 |
 | [Cleartrip](https://uiround.com/companies/cleartrip) | UI Engineer I, UI Engineer, SDE-2 and SDE-3 (general SDE loops, for comparison) | 4 |
 | [CleverTap](https://uiround.com/companies/clevertap) | Frontend Engineer, Senior Software Engineer (Frontend), Senior Engineer, Website Development | 5 |
+| [Coding Ninjas](https://uiround.com/companies/coding-ninjas) | Full Stack Developer, SDE Intern, Software Engineer | 3 |
 | [CoinDCX](https://uiround.com/companies/coindcx) | Senior Software Engineer 1 (Frontend), Senior Software Engineer 2 (Web), SDE 1 Frontend Developer, Software Engineer | 5 |
 | [CRED](https://uiround.com/companies/cred) | Frontend Developer, Web Engineer | 4 |
 | [Cult.fit](https://uiround.com/companies/cult-fit) | Frontend engineer (experienced), SDE-1 (campus), SDE intern (campus) | 5 |
@@ -454,6 +477,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Glance](https://uiround.com/companies/glance) | SDE-1, SDE-2, SDE-3, Frontend SDE-III | 5 |
 | [Groww](https://uiround.com/companies/groww) | SDE Intern (Web / Frontend), Frontend SDE-1, Frontend SDE-2 | 4 |
 | [HackerRank](https://uiround.com/companies/hackerrank) | Frontend Engineer II, SDE-2 (frontend), Senior Frontend Engineer, SDE-3 (frontend) | 5 |
+| [Hasura](https://uiround.com/companies/hasura) | Frontend (React) Engineer, Senior Frontend Engineer, Frontend Architect, Software Engineer | 4 |
 | [Housing.com](https://uiround.com/companies/housing-com) | Frontend Engineer (SDE-1), Front end Engineer, Software Development Engineer (Frontend) | 4 |
 | [Icertis](https://uiround.com/companies/icertis) | Lead UI Developer, Senior Software Engineer (React front end), Associate Software Engineer (campus), Lead Software Engineer (.NET and React) | 4 |
 | [IndiaMART](https://uiround.com/companies/indiamart) | Associate Engineer (fresher), Associate Software Engineer (intern + full time), JavaScript or front-end developer (older reports) | 4 |
@@ -525,10 +549,12 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [upGrad](https://uiround.com/companies/upgrad) | Frontend developer, Senior frontend developer, Software Engineer 2 | 4 |
 | [Upstox](https://uiround.com/companies/upstox) | SDE-2 (Frontend), SDE-1, SDE-2, SDE intern (6-month, off-campus) | 4 |
 | [Urban Company](https://uiround.com/companies/urban-company) | SDE-1, SDE-2, SDE-2 (Web Frontend) | 5 |
+| [Vedantu](https://uiround.com/companies/vedantu) | Software Engineer (SDE-1), Frontend Developer, Full Stack Developer (campus) | 4 |
 | [Whatfix](https://uiround.com/companies/whatfix) | Frontend developer, SDE-1 and SDE-2, R&D Engineer, Solution Engineer (campus) | 5 |
 | [Yellow.ai](https://uiround.com/companies/yellow-ai) | SDE-1, SDE-1 (Frontend), Software Development Engineer II, SDE-3 | 5 |
 | [Yubi](https://uiround.com/companies/yubi) | Senior Software Engineer - Frontend, Senior Software Engineer, Software Engineer (SDE-1), SDE-2 | 5 |
 | [Zepto](https://uiround.com/companies/zepto) | SDE-2 / Software Engineer II (Web), SE-3 (Web) | 5 |
+| [Zerodha](https://uiround.com/companies/zerodha) | Frontend Developer, Fullstack Developer, Software Developer | 3 |
 | [Zeta](https://uiround.com/companies/zeta) | SDE-1 (Frontend), SDE-2 (Frontend) | 5 |
 | [Zoho](https://uiround.com/companies/zoho) | Software Developer (fresher, off-campus), Software Developer (campus), Member Technical Staff, Front end developer, Web developer, Experienced software developer | 5 |
 | [Zomato](https://uiround.com/companies/zomato) | SDE-1 (UI), SDE-2 | 4 |
@@ -599,6 +625,7 @@ Not sure where to start? Start with the [Must-solve 150](https://uiround.com/mus
 | [Thoughtworks](https://uiround.com/companies/thoughtworks) | Graduate Application Developer (fresher), Application Developer or Consultant (experienced), Senior Front End Developer | 5 |
 | [Tiger Analytics](https://uiround.com/companies/tiger-analytics) | Software Engineer, Senior Analyst (full stack, React), Lead React Native Developer, Front end Developer | 6 |
 | [TO THE NEW](https://uiround.com/companies/to-the-new) | MEAN or MERN trainee (campus), Software engineer (fresher or early career), Front end developer, JavaScript developer | 4 |
+| [Toptal](https://uiround.com/companies/toptal) | Freelance Front-end Developer, Freelance React Developer, Freelance JavaScript Developer, Freelance Full-stack Developer | 4 |
 | [Tredence](https://uiround.com/companies/tredence) | Software Engineer, Full Stack Developer (React, Node.js), Fullstack Engineer (React and Node), Senior Software Engineer | 5 |
 | [Trigent Software](https://uiround.com/companies/trigent) | Angular Developer, Lead ReactJS Developer, Senior Developer (.NET with React or Angular), Associate Software Engineer (fresher) | 5 |
 | [UST](https://uiround.com/companies/ust) | Software Engineer (fresher, campus), Frontend engineer (experienced), Front end developer (experienced), Angular developer (experienced) | 5 |

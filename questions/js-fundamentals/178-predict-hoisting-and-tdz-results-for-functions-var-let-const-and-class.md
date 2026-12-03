@@ -100,4 +100,4 @@ Watch Snippet C, where a local `var` shadows an outer one for the whole function
 
 The full answer is free on UIRound: [Predict hoisting and TDZ results for functions, var, let, const and class](https://uiround.com/questions/predict-hoisting-and-tdz-results-for-functions-var-let-const-and-class). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20178%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20178%5D%20).

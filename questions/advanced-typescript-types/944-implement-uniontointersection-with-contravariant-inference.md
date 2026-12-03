@@ -59,4 +59,4 @@ The final `extends (x: infer I) => void` check must not distribute, or you infer
 
 The full answer is free on UIRound: [Implement UnionToIntersection with contravariant inference](https://uiround.com/questions/implement-uniontointersection-with-contravariant-inference). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20944%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20944%5D%20).

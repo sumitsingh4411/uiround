@@ -35,6 +35,10 @@ Schedulers, cancellation, backpressure and resilience patterns. Every question i
 | [Implement RxJS switchMap, mergeMap, concatMap and exhaustMap with correct completion and teardown](https://uiround.com/questions/implement-rxjs-switchmap-mergemap-concatmap-and-exhaustmap-with-correct-completion-and-teardown) | Hard | Coding | 55 min | Pro |
 | [Implement RxJS combineLatest, withLatestFrom, forkJoin, zip and race with exact completion rules](https://uiround.com/questions/implement-rxjs-combinelatest-withlatestfrom-forkjoin-zip-and-race-with-exact-completion-rules) | Hard | Coding | 55 min | Pro |
 | [Build webpack's chunk loader: deduped loads, dependency chunks, retries with backoff and timeouts](https://uiround.com/questions/build-webpacks-chunk-loader-deduped-loads-dependency-chunks-retries-with-backoff-and-timeouts) | Hard | Coding | 55 min | Pro |
+| [Implement the Web Locks API: exclusive and shared modes, ifAvailable, steal, AbortSignal and query()](https://uiround.com/questions/implement-the-web-locks-api-exclusive-and-shared-modes-ifavailable-steal-abortsignal-and-query) | Hard | Coding | 55 min | Pro |
+| [Build operational transformation for plain text: compose, transform, a server history and a client that buffers edits](https://uiround.com/questions/build-operational-transformation-for-plain-text-compose-transform-a-server-history-and-a-client-that-buffers) | Hard | Coding | 70 min | Pro |
+| [Deliver chat messages in causal order with vector clocks: buffering, duplicates, gaps and one shared timeline](https://uiround.com/questions/deliver-chat-messages-in-causal-order-with-vector-clocks-buffering-duplicates-gaps-and-one-shared-timeline) | Hard | Coding | 50 min | Pro |
+| [Build state-based CRDTs: a PN-counter, an add-wins OR-Set without tombstones and a last-writer-wins map](https://uiround.com/questions/build-state-based-crdts-a-pn-counter-an-add-wins-or-set-without-tombstones-and-a-last-writer-wins-map) | Hard | Coding | 60 min | Pro |
 
 ---
 

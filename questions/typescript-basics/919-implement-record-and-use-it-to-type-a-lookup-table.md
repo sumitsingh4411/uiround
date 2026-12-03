@@ -56,4 +56,4 @@ When every member of the key union is required, a table that forgets one key fai
 
 The full answer is free on UIRound: [Implement Record and use it to type a lookup table](https://uiround.com/questions/implement-record-and-use-it-to-type-a-lookup-table). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20919%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20919%5D%20).

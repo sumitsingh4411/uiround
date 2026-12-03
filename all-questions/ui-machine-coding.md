@@ -144,6 +144,9 @@ Accessible, keyboard-friendly widgets built under interview time pressure. Every
 | [Build a weather search widget: city lookup, loading and error states, a °C/°F toggle and recent searches](https://uiround.com/questions/build-a-weather-search-widget-city-lookup-loading-and-error-states-a-c-f-toggle-and-recent-searches) | Medium | Coding | 50 min | Pro |
 | [Build a configurable progress bar component: determinate, indeterminate, buffer, segments and colour thresholds](https://uiround.com/questions/build-a-configurable-progress-bar-component-determinate-indeterminate-buffer-segments-and-colour) | Medium | Coding | 40 min | Pro |
 | [Build a country and capital matching game: pick two buttons, clear correct pairs and flag wrong ones](https://uiround.com/questions/build-a-country-and-capital-matching-game-pick-two-buttons-clear-correct-pairs-and-flag-wrong-ones) | Medium | Coding | 35 min | Pro |
+| [Build a tag filter that keeps up to three selected tags in the URL across reloads](https://uiround.com/questions/build-a-tag-filter-that-keeps-up-to-three-selected-tags-in-the-url-across-reloads) | Medium | Coding | 40 min | Pro |
+| [Build a movie search by year with validation, loading, empty and error states](https://uiround.com/questions/build-a-movie-search-by-year-with-validation-loading-empty-and-error-states) | Medium | Coding | 30 min | Pro |
+| [Build a support ticket viewer with 25-per-page paging and a detail view that returns to the same page](https://uiround.com/questions/build-a-support-ticket-viewer-with-25-per-page-paging-and-a-detail-view-that-returns-to-the-same-page) | Medium | Coding | 45 min | Pro |
 
 ---
 

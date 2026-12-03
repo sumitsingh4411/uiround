@@ -1,22 +1,32 @@
 <div align="center">
 
-<a href="https://uiround.com"><img src="assets/logo.png" alt="UIRound logo" width="84" height="84"></a>
+<a href="https://uiround.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="Awesome frontend interview questions by UIRound: 1,542 questions with tests you run in the browser, 206 system design questions and 600+ company guides" width="100%">
+  </picture>
+</a>
 
-# UIRound: Frontend Interview Questions and Answers
+<br><br>
 
-**JavaScript · React · TypeScript · HTML & CSS · Machine coding · Frontend system design**
+<a href="https://uiround.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-practise-dark.png"><img src="assets/btn-practise-light.png" alt="Practise free on uiround.com" height="44"></picture></a>&nbsp;
+<a href="all-questions/README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-questions-dark.png"><img src="assets/btn-questions-light.png" alt="Browse all 1,542 questions" height="44"></picture></a>&nbsp;
+<a href="https://uiround.com/system-design"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-design-dark.png"><img src="assets/btn-design-light.png" alt="System design course" height="44"></picture></a>&nbsp;
+<a href="https://github.com/sumitsingh4411/uiround/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-star-dark.png"><img src="assets/btn-star-light.png" alt="Star this repo" height="44"></picture></a>
 
-Read each question and a short answer here, then solve it on **[UIRound](https://uiround.com)** in a browser editor with real tests, a step-by-step answer and the follow-up questions interviewers ask next. For college students and freshers from any college (tier-1, tier-2 or tier-3), SDE-1, SDE-2, SDE-3 and senior engineers, and anyone preparing for FAANG and big-tech frontend interviews.
+<br>
 
-[![Practise with tests on uiround.com](https://img.shields.io/badge/uiround.com-practise%20with%20tests-0071e3?style=for-the-badge)](https://uiround.com)
-[![Free questions in every track](https://img.shields.io/badge/free-questions%20in%20every%20track-34c759?style=for-the-badge)](https://uiround.com/questions?access=free)
-[![Last commit](https://img.shields.io/github/last-commit/sumitsingh4411/uiround-interview-prep?style=for-the-badge&color=a855f7)](https://github.com/sumitsingh4411/uiround-interview-prep/commits/main)
+<sub>For college students and freshers, SDE-1, SDE-2, SDE-3 and FAANG prep · free questions with answers in every track</sub>
 
-[**All questions**](all-questions/README.md) &nbsp;·&nbsp; [**All companies**](companies/README.md) &nbsp;·&nbsp; [**Question bank**](https://uiround.com/questions) &nbsp;·&nbsp; [**System design course**](https://uiround.com/system-design) &nbsp;·&nbsp; [**Quiz and flashcards**](https://uiround.com/quiz) &nbsp;·&nbsp; [**Mock interview**](https://uiround.com/mock-interview) &nbsp;·&nbsp; [**Study plans**](https://uiround.com/study-plans) &nbsp;·&nbsp; [**Best prep websites**](https://uiround.com/best-frontend-interview-prep.html)
+<sub>[All questions](all-questions/README.md) &nbsp;·&nbsp; [Companies](companies/README.md) &nbsp;·&nbsp; [Question bank](https://uiround.com/questions) &nbsp;·&nbsp; [Quiz and flashcards](https://uiround.com/quiz) &nbsp;·&nbsp; [Mock interview](https://uiround.com/mock-interview) &nbsp;·&nbsp; [Study plans](https://uiround.com/study-plans) &nbsp;·&nbsp; [Best prep websites](https://uiround.com/best-frontend-interview-prep.html)</sub>
 
 </div>
 
-<br>
+## How it works
+
+1. **Pick a question.** Browse by topic, by experience level or by company, or start with the [free questions](#free-questions) below.
+2. **Write the code and run the tests.** JavaScript, TypeScript and React run in your browser, and hidden tests check your answer the way an interviewer would.
+3. **Read the answer, then the follow-ups.** A step-by-step solution, the complexity, the edge cases, and the questions an interviewer asks next.
 
 <p align="center">
   <a href="https://uiround.com/questions/implement-debounce-with-cancel-and-flush">
@@ -27,20 +37,15 @@ Read each question and a short answer here, then solve it on **[UIRound](https:/
   </a>
 </p>
 
-## How it works
-
-1. **Pick a question.** Browse by topic, by experience level or by company, or start with the [free questions](#free-questions) below.
-2. **Write the code and run the tests.** JavaScript, TypeScript and React run in your browser, and hidden tests check your answer the way an interviewer would.
-3. **Read the answer, then the follow-ups.** A step-by-step solution, the complexity, the edge cases, and the questions an interviewer asks next.
-
 ⭐ **Star this repo** to keep it handy and help other developers find it. Looking for a long list to read through? The open-source [Frontend Interview Questions handbook](https://github.com/sumitsingh4411/frontend-interview-questions) has 3,000+ questions with worked solutions.
 
 ## Contents
 
 - [How it works](#how-it-works)
 - [All questions, by track](all-questions/README.md)
-- [All 578 companies, A to Z](companies/README.md)
+- [All 605 companies, A to Z](companies/README.md)
 - [Most asked frontend interview questions](#most-asked-frontend-interview-questions)
+- [Frontend interview questions by type: JavaScript, React, machine coding, system design](#frontend-interview-questions-by-type)
 - [Interview questions and answers by topic](#interview-questions-and-answers-by-topic)
 - [Prepare by experience: freshers, SDE-1, SDE-2, SDE-3](#prepare-by-experience)
 - [Prepare by company](#prepare-by-company)
@@ -78,6 +83,318 @@ The questions that come up most often in public frontend interview reports, acro
 | 20 | [Implement binary search and its variants: insert position, first and last match, rotated arrays](https://uiround.com/questions/implement-binary-search-and-its-variants-insert-position-first-and-last-match-rotated-arrays) | Easy | Strings, objects & algorithms | Free |
 
 See the full ranking on the site: [most asked first](https://uiround.com/questions?sort=most-asked).
+
+<!-- questions-by-type:start -->
+## Frontend interview questions by type
+
+1,542 questions in all. Here are the most asked of each kind, ranked by how many companies reported them in public interview reports. Every link opens the question on UIRound with starter code and tests you can run in the browser.
+
+- [JavaScript coding interview questions](#javascript-coding-interview-questions)
+- [Promises, async and concurrency questions](#promises-async-and-concurrency-questions)
+- [React interview questions](#react-interview-questions)
+- [Frontend machine coding questions](#frontend-machine-coding-questions)
+- [Frontend system design questions](#frontend-system-design-questions)
+- [Output-based and tricky JavaScript questions](#output-based-and-tricky-javascript-questions)
+- [HTML, CSS and DOM questions](#html-css-and-dom-questions)
+- [Browser, network and performance questions](#browser-network-and-performance-questions)
+- [TypeScript interview questions](#typescript-interview-questions)
+- [DSA questions in JavaScript](#dsa-questions-in-javascript)
+
+### JavaScript coding interview questions
+
+Polyfills, utilities and the core language: rebuild map, bind, debounce, deep clone and the helpers every round asks for.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Implement a function to flatten a nested array](https://uiround.com/questions/implement-a-function-to-flatten-a-nested-array) | Easy | Free |
+| 2 | [Implement Function.prototype.bind(), including partial arguments](https://uiround.com/questions/implement-function-prototype-bind-including-partial) | Easy | Free |
+| 3 | [Implement debounce() with cancel() and flush()](https://uiround.com/questions/implement-debounce-with-cancel-and-flush) | Medium | Free |
+| 4 | [Implement curry() supporting partial application](https://uiround.com/questions/implement-curry-supporting-partial-application) | Medium | Free |
+| 5 | [Turn flat { id, parentId } records into a tree and an adjacency list, and find the nearest matching folder with BFS](https://uiround.com/questions/turn-flat-id-parentid-records-into-a-tree-and-an-adjacency-list-and-find-the-nearest-matching-folder-with-bfs) | Easy | Free |
+| 6 | [Implement memoize() with custom cache keys](https://uiround.com/questions/implement-memoize-with-custom-cache-keys) | Medium | Free |
+| 7 | [Implement an LRU cache](https://uiround.com/questions/implement-an-lru-cache) | Medium | Pro |
+| 8 | [Implement binary search and its variants: insert position, first and last match, rotated arrays](https://uiround.com/questions/implement-binary-search-and-its-variants-insert-position-first-and-last-match-rotated-arrays) | Easy | Free |
+| 9 | [Implement an EventEmitter with on, off, emit, and once](https://uiround.com/questions/implement-an-eventemitter-with-on-off-emit-and-once) | Medium | Pro |
+| 10 | [Implement Array.prototype.map()](https://uiround.com/questions/implement-array-prototype-map) | Easy | Pro |
+| 11 | [Implement Array.prototype.reduce()](https://uiround.com/questions/implement-array-prototype-reduce) | Easy | Pro |
+| 12 | [Squash a nested object into dot-path keys, and unsquash it back](https://uiround.com/questions/squash-a-nested-object-into-dot-path-keys-and-unsquash-it-back) | Easy | Pro |
+| 13 | [Implement infinite currying: sum(1)(2)(3)()](https://uiround.com/questions/implement-infinite-currying-sum-1-2-3) | Easy | Pro |
+| 14 | [Design a min stack and a randomized set with O(1) operations](https://uiround.com/questions/design-a-min-stack-and-a-randomized-set-with-o-1-operations) | Easy | Pro |
+| 15 | [Implement throttle() with leading and trailing options](https://uiround.com/questions/implement-throttle-with-leading-and-trailing-options) | Medium | Free |
+| 16 | [Implement Array.prototype.filter()](https://uiround.com/questions/implement-array-prototype-filter) | Easy | Pro |
+| 17 | [Check whether two strings are anagrams](https://uiround.com/questions/check-whether-two-strings-are-anagrams) | Easy | Pro |
+| 18 | [Merge two sorted arrays](https://uiround.com/questions/merge-two-sorted-arrays) | Easy | Pro |
+| 19 | [Implement clearAllTimeouts() by tracking pending timers](https://uiround.com/questions/implement-clearalltimeouts-by-tracking-pending-timers) | Easy | Pro |
+| 20 | [Find the longest substring without repeating characters](https://uiround.com/questions/find-the-longest-substring-without-repeating-characters) | Easy | Pro |
+| 21 | [Find the longest common prefix, the common path prefix and anagram groups of phrases](https://uiround.com/questions/find-the-longest-common-prefix-the-common-path-prefix-and-anagram-groups-of-phrases) | Easy | Pro |
+| 22 | [Find the maximum subarray with Kadane's algorithm and the best time to buy and sell a stock](https://uiround.com/questions/find-the-maximum-subarray-with-kadane-s-algorithm-and-the-best-time-to-buy-and-sell-a-stock) | Easy | Pro |
+| 23 | [Detect a cycle in a linked list with Floyd's algorithm and find where it starts](https://uiround.com/questions/detect-a-cycle-in-a-linked-list-with-floyd-s-algorithm-and-find-where-it-starts) | Easy | Pro |
+| 24 | [Count the ways to climb stairs taking 1 or 2 steps, and the cheapest way up](https://uiround.com/questions/count-the-ways-to-climb-stairs-taking-1-or-2-steps-and-the-cheapest-way-up) | Easy | Pro |
+| 25 | [Implement deep clone with circular references, Map, Set, and Date](https://uiround.com/questions/implement-deep-clone-with-circular-references-map-set-and) | Medium | Pro |
+| 26 | [Convert currencies over a graph of exchange rates: indirect paths and reverse edges](https://uiround.com/questions/convert-currencies-over-a-graph-of-exchange-rates-indirect-paths-and-reverse-edges) | Medium | Pro |
+| 27 | [Build a Snakes and Ladders engine: players, an injected die, snakes, ladders and an exact finish](https://uiround.com/questions/build-a-snakes-and-ladders-engine-players-an-injected-die-snakes-ladders-and-an-exact-finish) | Medium | Pro |
+| 28 | [Model a file system: O(1) path lookup, create/get/set, print the tree and composable search filters](https://uiround.com/questions/model-a-file-system-o-1-path-lookup-create-get-set-print-the-tree-and-composable-search-filters) | Medium | Pro |
+| 29 | [Memoize with expiry and a maximum size, shared across modules that fetch by key](https://uiround.com/questions/memoize-with-expiry-and-a-maximum-size-shared-across-modules-that-fetch-by-key) | Medium | Pro |
+| 30 | [Implement Function.prototype.call()](https://uiround.com/questions/implement-function-prototype-call) | Easy | Pro |
+
+**All 329 →** [JavaScript fundamentals](all-questions/js-fundamentals.md) · [JavaScript utilities](all-questions/js-utilities.md) · [Strings and objects](all-questions/strings-objects-algorithms.md)
+
+### Promises, async and concurrency questions
+
+Promise.all and friends from scratch, retries, cancellation, task pools and schedulers.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Implement Promise.all() from scratch](https://uiround.com/questions/implement-promise-all-from-scratch) | Medium | Free |
+| 2 | [Implement mapLimit() / throttlePromises() with maximum N concurrent tasks](https://uiround.com/questions/implement-maplimit-throttlepromises-with-maximum-n) | Medium | Free |
+| 3 | [Implement Promise.race()](https://uiround.com/questions/implement-promise-race) | Medium | Free |
+| 4 | [Implement a Promise library with .then(), .catch(), chaining, and asynchronous handler scheduling](https://uiround.com/questions/implement-a-promise-library-with-then-catch-chaining-and) | Hard | Free |
+| 5 | [Implement Promise.allSettled()](https://uiround.com/questions/implement-promise-allsettled) | Medium | Free |
+| 6 | [Implement Promise.any() with AggregateError](https://uiround.com/questions/implement-promise-any-with-aggregateerror) | Medium | Pro |
+| 7 | [Implement a retry() utility supporting maximum attempts and delays](https://uiround.com/questions/implement-a-retry-utility-supporting-maximum-attempts-and) | Medium | Pro |
+| 8 | [Implement a token-bucket API rate limiter](https://uiround.com/questions/implement-a-token-bucket-api-rate-limiter) | Medium | Free |
+| 9 | [Implement sleep() with cancellation and run async tasks in sequence](https://uiround.com/questions/implement-sleep-with-cancellation-and-run-async-tasks-in-sequence) | Medium | Pro |
+| 10 | [Memoize a callback-style async function: cache by arguments, share in-flight calls and never cache errors](https://uiround.com/questions/memoize-a-callback-style-async-function-cache-by-arguments-share-in-flight-calls-and-never-cache-errors) | Medium | Pro |
+| 11 | [Build an async.queue-style task queue and a two-at-a-time FIFO or LIFO callback queue](https://uiround.com/questions/build-an-async-queue-style-task-queue-and-a-two-at-a-time-fifo-or-lifo-callback-queue) | Medium | Free |
+| 12 | [Implement an asynchronous dependency graph executor where tasks run only after their dependencies complete](https://uiround.com/questions/implement-an-asynchronous-dependency-graph-executor-where) | Hard | Free |
+| 13 | [Implement asyncMap() preserving result order](https://uiround.com/questions/implement-asyncmap-preserving-result-order) | Medium | Pro |
+| 14 | [Implement asyncReduce() with sequential execution](https://uiround.com/questions/implement-asyncreduce-with-sequential-execution) | Medium | Pro |
+| 15 | [Implement promisePool() using worker loops](https://uiround.com/questions/implement-promisepool-using-worker-loops) | Medium | Pro |
+
+**All 112 →** [Promises and async](all-questions/promises-async.md) · [Concurrency](all-questions/concurrency-scheduling.md) · [Advanced concurrency](all-questions/advanced-concurrency.md)
+
+### React interview questions
+
+Custom hooks without stale closures, state, data fetching, forms and rendering internals.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Build infinite scrolling using IntersectionObserver](https://uiround.com/questions/build-infinite-scrolling-using-intersectionobserver) | Medium | Free |
+| 2 | [Build search-as-you-type with debounce and AbortController](https://uiround.com/questions/build-search-as-you-type-with-debounce-and-abortcontroller) | Medium | Free |
+| 3 | [Implement a virtualized list rendering 100,000 items efficiently](https://uiround.com/questions/implement-a-virtualized-list-rendering-100-000-items) | Medium | Free |
+| 4 | [Build a schema-driven form with conditional fields and pluggable field types](https://uiround.com/questions/build-a-schema-driven-form-with-conditional-fields-and-pluggable-field-types) | Hard | Free |
+| 5 | [Implement a small Redux-style store using subscriptions and reducers](https://uiround.com/questions/implement-a-small-redux-style-store-using-subscriptions-and) | Medium | Free |
+| 6 | [Implement useMemo, useCallback and useRef from scratch](https://uiround.com/questions/implement-usememo-usecallback-and-useref-from-scratch) | Medium | Free |
+| 7 | [Build a list of independent counters: add, remove and reset, with a derived total](https://uiround.com/questions/build-a-list-of-independent-counters-add-remove-and-reset-with-a-derived-total) | Medium | Pro |
+| 8 | [Review a React pull request: find the bugs, security holes, accessibility and performance problems](https://uiround.com/questions/review-a-react-pull-request-find-the-bugs-security-holes-accessibility-and-performance-problems) | Medium | Free |
+| 9 | [Implement a mini useState and useEffect hooks engine](https://uiround.com/questions/implement-a-mini-usestate-and-useeffect-hooks-engine) | Hard | Free |
+| 10 | [Build a reusable React modal using portals](https://uiround.com/questions/build-a-reusable-react-modal-using-portals) | Medium | Pro |
+| 11 | [Build a multi-step form as a useReducer state machine with no impossible states](https://uiround.com/questions/build-a-multi-step-form-as-a-usereducer-state-machine-with-no-impossible-states) | Medium | Pro |
+| 12 | [Build a shopping cart with coupons, delivery fees and persistence](https://uiround.com/questions/build-a-shopping-cart-with-coupons-delivery-fees-and-persistence) | Medium | Pro |
+| 13 | [Expose one command with useImperativeHandle: focusFirstInvalid() and reset()](https://uiround.com/questions/expose-one-command-with-useimperativehandle-focusfirstinvalid-and-reset) | Medium | Pro |
+| 14 | [Build an expense tracker with category totals, an accessible SVG chart and a month filter](https://uiround.com/questions/build-an-expense-tracker-with-category-totals-an-accessible-svg-chart-and-a-month-filter) | Medium | Pro |
+| 15 | [Build usePagination(): page windows with ellipses, clamping and page size changes](https://uiround.com/questions/build-usepagination-page-windows-with-ellipses-clamping-and-page-size-changes) | Medium | Pro |
+| 16 | [Build a headless useCombobox: state, keyboard, ARIA prop getters and a styled consumer](https://uiround.com/questions/build-a-headless-usecombobox-state-keyboard-aria-prop-getters-and-a-styled-consumer) | Medium | Pro |
+| 17 | [Draw a circle that follows the cursor in a box, then only on click, with refs instead of state](https://uiround.com/questions/draw-a-circle-that-follows-the-cursor-in-a-box-then-only-on-click-with-refs-instead-of-state) | Medium | Pro |
+| 18 | [Build useIsMounted, then replace it with an effect that aborts and ignores stale results](https://uiround.com/questions/build-useismounted-then-replace-it-with-an-effect-that-aborts-and-ignores-stale-results) | Medium | Pro |
+| 19 | [Build tabs whose panels load on first view and keep their content: no duplicate loads, retry and hover preload](https://uiround.com/questions/build-tabs-whose-panels-load-on-first-view-and-keep-their-content-no-duplicate-loads-retry-and-hover-preload) | Medium | Pro |
+| 20 | [Build a filters panel that saves with one debounced POST: instant toggles, coalesced saves and retry](https://uiround.com/questions/build-a-filters-panel-that-saves-with-one-debounced-post-instant-toggles-coalesced-saves-and-retry) | Medium | Pro |
+
+**All 162 →** [React hooks and state](all-questions/react-hooks-state.md) · [React patterns](all-questions/react-patterns.md) · [Advanced React](all-questions/advanced-react.md)
+
+### Frontend machine coding questions
+
+Build real components under interview time: autocomplete, modals, carousels, tables, kanban boards, editors and games.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Build a todo list app in React with editing, filters and persistence](https://uiround.com/questions/build-a-todo-list-app-in-react-with-editing-filters-and-persistence) | Medium | Free |
+| 2 | [Build a typeahead/autocomplete with caching and keyboard support](https://uiround.com/questions/build-a-typeahead-autocomplete-with-caching-and-keyboard) | Medium | Free |
+| 3 | [Build a nested comments component with threaded replies](https://uiround.com/questions/build-a-nested-comments-component-with-threaded-replies) | Medium | Free |
+| 4 | [Build an accessible carousel with autoplay that pauses on hover and focus, swipe and reduced motion](https://uiround.com/questions/build-an-accessible-carousel-with-autoplay-that-pauses-on-hover-and-focus-swipe-and-reduced-motion) | Medium | Pro |
+| 5 | [Build a tree view with expand, collapse, and checkbox selection](https://uiround.com/questions/build-a-tree-view-with-expand-collapse-and-checkbox) | Medium | Pro |
+| 6 | [Build tic-tac-toe on an N×N board with M in a row to win](https://uiround.com/questions/build-tic-tac-toe-on-an-n-by-n-board-with-m-in-a-row-to-win) | Medium | Free |
+| 7 | [Build a nested file explorer with add, rename, and delete](https://uiround.com/questions/build-a-nested-file-explorer-with-add-rename-and-delete) | Medium | Pro |
+| 8 | [Build a drag-and-drop Kanban board](https://uiround.com/questions/build-a-drag-and-drop-kanban-board) | Medium | Pro |
+| 9 | [Build a progress bar system supporting multiple queued animations](https://uiround.com/questions/build-a-progress-bar-system-supporting-multiple-queued) | Medium | Pro |
+| 10 | [Build a compound <Tabs> component with full ARIA and roving tabindex](https://uiround.com/questions/build-a-compound-tabs-component-with-full-aria-and-roving-tabindex) | Medium | Pro |
+| 11 | [Build a one-time-code (OTP) input with paste, backspace and arrow-key support](https://uiround.com/questions/build-a-one-time-code-input-with-paste-backspace-and-arrow-key-support) | Medium | Pro |
+| 12 | [Build a memory card-matching game](https://uiround.com/questions/build-a-memory-card-matching-game) | Medium | Pro |
+| 13 | [Build an accessible accordion with keyboard navigation](https://uiround.com/questions/build-an-accessible-accordion-with-keyboard-navigation) | Medium | Pro |
+| 14 | [Build a sortable and filterable data table](https://uiround.com/questions/build-a-sortable-and-filterable-data-table) | Medium | Pro |
+| 15 | [Build Grid Lights that switch off in reverse order](https://uiround.com/questions/build-grid-lights-that-switch-off-in-reverse-order) | Medium | Pro |
+| 16 | [Build Wordle with correct scoring for repeated letters](https://uiround.com/questions/build-wordle-with-correct-scoring-for-repeated-letters) | Medium | Pro |
+| 17 | [Build a resizable split pane with pointer and keyboard support](https://uiround.com/questions/build-a-resizable-split-pane-with-pointer-and-keyboard-support) | Medium | Pro |
+| 18 | [Build the Snake game with a pure game loop](https://uiround.com/questions/build-the-snake-game-with-a-pure-game-loop) | Medium | Pro |
+| 19 | [Build a users CRUD screen with filter, select, create, update and delete](https://uiround.com/questions/build-a-users-crud-screen-with-filter-select-create-update-and-delete) | Medium | Pro |
+| 20 | [Build an accessible tooltip that flips and stays on screen](https://uiround.com/questions/build-an-accessible-tooltip-that-flips-and-stays-on-screen) | Medium | Pro |
+| 21 | [Build a counter with step size, min/max bounds, reset and undo/redo](https://uiround.com/questions/build-a-counter-with-step-size-min-max-bounds-reset-and-undo-redo) | Medium | Pro |
+| 22 | [Build Minesweeper with a safe first click, iterative flood fill and flags](https://uiround.com/questions/build-minesweeper-with-a-safe-first-click-iterative-flood-fill-and-flags) | Medium | Pro |
+| 23 | [Build a calculator with useReducer: chained operations, backspace and divide-by-zero errors](https://uiround.com/questions/build-a-calculator-with-usereducer-chained-operations-backspace-and-divide-by-zero-errors) | Medium | Pro |
+| 24 | [Build a month calendar with a six-row grid, navigation and events per day](https://uiround.com/questions/build-a-month-calendar-with-a-six-row-grid-navigation-and-events-per-day) | Medium | Pro |
+| 25 | [Build a live poll widget whose percentage bars always add up to 100](https://uiround.com/questions/build-a-live-poll-widget-whose-percentage-bars-always-add-up-to-100) | Medium | Pro |
+| 26 | [Build a weekly ad schedule picker with 4-hour slots, drag to select and merged time ranges](https://uiround.com/questions/build-a-weekly-ad-schedule-picker-with-4-hour-slots-drag-to-select-and-merged-time-ranges) | Medium | Pro |
+| 27 | [Draw two circles with left and right mouse drags and recolour them when they overlap](https://uiround.com/questions/draw-two-circles-with-left-and-right-mouse-drags-and-recolour-them-when-they-overlap) | Medium | Pro |
+| 28 | [Build a People You May Know card list in vanilla JS with See more and one delegated listener](https://uiround.com/questions/build-a-people-you-may-know-card-list-in-vanilla-js-with-see-more-and-one-delegated-listener) | Medium | Pro |
+| 29 | [Build a meeting room booking app with conflict detection, a next free slot and GraphQL errors](https://uiround.com/questions/build-a-meeting-room-booking-app-with-conflict-detection-a-next-free-slot-and-graphql-errors) | Medium | Pro |
+| 30 | [Build a customer-support chat page with a searchable chat list, date separators and bot options](https://uiround.com/questions/build-a-customer-support-chat-page-with-a-searchable-chat-list-date-separators-and-bot-options) | Medium | Pro |
+
+**All 151 →** [UI machine coding](all-questions/ui-machine-coding.md) · [Advanced machine coding](all-questions/advanced-machine-coding-dsa.md)
+
+### Frontend system design questions
+
+Design the frontends of WhatsApp, Google Docs, YouTube, Instagram, checkout flows and dashboards, round by round.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Design WhatsApp Web: real-time messaging, ordering, offline state and reconciliation](https://uiround.com/questions/design-whatsapp-web-real-time-messaging-ordering-offline) | Hard | Free |
+| 2 | [Design an autocomplete system serving millions of users with caching and request cancellation](https://uiround.com/questions/design-an-autocomplete-system-serving-millions-of-users) | Hard | Free |
+| 3 | [Design a micro-frontend shell with independent deployment and shared dependency versioning](https://uiround.com/questions/design-a-micro-frontend-shell-with-independent-deployment) | Hard | Free |
+| 4 | [Design Google Maps/Uber live tracking: map rendering, location updates, smoothing, and state synchronization](https://uiround.com/questions/design-google-maps-uber-live-tracking-map-rendering) | Hard | Free |
+| 5 | [Design a news feed with infinite scroll](https://uiround.com/questions/design-a-news-feed-with-infinite-scroll) | Hard | Free |
+| 6 | [Design a calendar web app like Google Calendar](https://uiround.com/questions/design-a-calendar-web-app-like-google-calendar) | Hard | Pro |
+| 7 | [Design a ticket booking flow like BookMyShow: seat holds, countdowns, payment and high-demand sales](https://uiround.com/questions/design-a-ticket-booking-flow-like-bookmyshow-seat-holds-countdowns-payment-and-high-demand-sales) | Hard | Pro |
+| 8 | [Design Google Docs: collaborative editing with CRDT or OT, cursors, and conflict resolution](https://uiround.com/questions/design-google-docs-collaborative-editing-with-crdt-or-ot) | Hard | Pro |
+| 9 | [Design Google Sheets: virtualized cells, formulas, dependency graphs, and editing](https://uiround.com/questions/design-google-sheets-virtualized-cells-formulas-dependency) | Hard | Pro |
+| 10 | [Design a notification system: in-app and push, with badge counts synced across tabs and devices](https://uiround.com/questions/design-a-notification-system-in-app-and-push-with-badge-counts-synced-across-tabs-and-devices) | Hard | Pro |
+| 11 | [Design feature flags and A/B tests that cause no flicker or layout shift](https://uiround.com/questions/design-feature-flags-and-a-b-tests-that-cause-no-flicker-or-layout-shift) | Hard | Pro |
+| 12 | [Choose a rendering strategy per route for a marketplace](https://uiround.com/questions/choose-a-rendering-strategy-per-route-for-a-marketplace) | Hard | Pro |
+| 13 | [Design a web email client like Gmail or Outlook](https://uiround.com/questions/design-a-web-email-client-like-gmail-or-outlook) | Hard | Pro |
+| 14 | [Design the Netflix web app: personalised rows, hover previews and the video player](https://uiround.com/questions/design-the-netflix-web-app-personalised-rows-hover-previews-and-the-video-player) | Hard | Pro |
+| 15 | [Design a Jira-style issue board for 10,000 issues: virtualised columns, rank keys, live updates and conflicts](https://uiround.com/questions/design-a-jira-style-issue-board-for-10-000-issues-virtualised-columns-rank-keys-live-updates-and-conflicts) | Hard | Pro |
+| 16 | [Design a config-driven widget builder: widget schema, renderer registry and how client apps integrate it](https://uiround.com/questions/design-a-config-driven-widget-builder-widget-schema-renderer-registry-and-how-client-apps-integrate-it) | Hard | Pro |
+| 17 | [Design an ops dashboard for food orders not accepted within 2 minutes: detection pipeline, Redux store and live push](https://uiround.com/questions/design-an-ops-dashboard-for-food-orders-not-accepted-within-2-minutes-detection-pipeline-redux-store-and-live-push) | Hard | Pro |
+| 18 | [Design a live world map that shows a blip for every new member when data arrives only every 5 minutes](https://uiround.com/questions/design-a-live-world-map-that-shows-a-blip-for-every-new-member-when-data-arrives-only-every-5-minutes) | Hard | Pro |
+| 19 | [Design Slack's message composer: @mentions, rich text, drafts and real-time delivery](https://uiround.com/questions/design-slacks-message-composer-mentions-rich-text-drafts-and-real-time-delivery) | Hard | Pro |
+| 20 | [Design a video player product: features and revenue as a PM, then the frontend architecture, HTTP APIs and content security](https://uiround.com/questions/design-a-video-player-product-features-and-revenue-as-a-pm-then-the-frontend-architecture-http-apis-and-content-security) | Hard | Pro |
+| 21 | [Design a frontend authentication package: login, signup, logout, offline session storage and optimisations](https://uiround.com/questions/design-a-frontend-authentication-package-login-signup-logout-offline-session-storage-and-optimisations) | Hard | Pro |
+| 22 | [Design book search end to end: instant suggestions, a server-rendered results page, CDN caching and the search backend](https://uiround.com/questions/design-book-search-end-to-end-instant-suggestions-a-server-rendered-results-page-cdn-caching-and-the-search-backend) | Hard | Pro |
+| 23 | [Design the Google Search results page: snippets, ads, continuous results and a sub-second first paint](https://uiround.com/questions/design-the-google-search-results-page-snippets-ads-continuous-results-and-a-sub-second-first-paint) | Hard | Pro |
+| 24 | [Design closed captions for a video platform like YouTube: caption formats, loading, sync, local storage and accessibility](https://uiround.com/questions/design-closed-captions-for-a-video-platform-like-youtube-caption-formats-loading-sync-local-storage-and-accessibility) | Hard | Pro |
+| 25 | [Design a CMS dashboard: real-time updates, role-based access, virtualised lists and offline edits with conflicts](https://uiround.com/questions/design-a-cms-dashboard-real-time-updates-role-based-access-virtualised-lists-and-offline-edits-with-conflicts) | Hard | Pro |
+| 26 | [Design search inside a large PDF viewer: find, highlight and step through matches across pages](https://uiround.com/questions/design-search-inside-a-large-pdf-viewer-find-highlight-and-step-through-matches-across-pages) | Hard | Pro |
+| 27 | [Design a ride-booking flow like Uber or Ola: pickup and drop selection, fare estimates, driver matching states and cancellation](https://uiround.com/questions/design-a-ride-booking-flow-like-uber-or-ola-pickup-and-drop-selection-fare-estimates-driver-matching-states-and-cancellation) | Hard | Pro |
+| 28 | [Design a two-player team battle game: P0, P1 and P2 features, a turn engine and live sync](https://uiround.com/questions/design-a-two-player-team-battle-game-p0-p1-and-p2-features-a-turn-engine-and-live-sync) | Hard | Pro |
+| 29 | [Design a stock photo site like Unsplash: search, tag filters and sorting, a masonry grid and downloads](https://uiround.com/questions/design-a-stock-photo-site-like-unsplash-search-tag-filters-and-sorting-a-masonry-grid-and-downloads) | Hard | Pro |
+| 30 | [Design an internal financial records dashboard: a summary, a searchable history table, partial API failures and accessible errors](https://uiround.com/questions/design-an-internal-financial-records-dashboard-a-summary-a-searchable-history-table-partial-api) | Hard | Pro |
+
+**All 206 →** [All frontend system design questions](all-questions/frontend-system-design.md) · [Free system design course](https://uiround.com/system-design)
+
+### Output-based and tricky JavaScript questions
+
+Predict what the code logs: the event loop, hoisting, this, closures, coercion and promises.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Predict hoisting and TDZ results for functions, var, let, const and class](https://uiround.com/questions/predict-hoisting-and-tdz-results-for-functions-var-let-const-and-class) | Easy | Free |
+| 2 | [Predict the event-loop order of setTimeout, promises, queueMicrotask and await](https://uiround.com/questions/predict-the-event-loop-order-of-settimeout-promises-queuemicrotask-and-await) | Easy | Free |
+| 3 | [Sequential versus parallel awaits: predict how long each snippet takes, then fix the slow ones](https://uiround.com/questions/sequential-versus-parallel-awaits-predict-how-long-each-snippet-takes-then-fix-the-slow-ones) | Medium | Free |
+| 4 | [Predict quick-fire results: a detached method, a shadowed let, a shallow Object.freeze, Promise.resolve(fn) and -0](https://uiround.com/questions/predict-quick-fire-results-a-detached-method-a-shadowed-let-a-shallow-object-freeze-promise-resolve) | Easy | Pro |
+| 5 | [Predict what this refers to in methods, detached calls, arrows, bind and new](https://uiround.com/questions/predict-what-this-refers-to-in-methods-detached-calls-arrows-bind-and-new) | Easy | Pro |
+| 6 | [Predict which color wins: specificity, !important and cascade layers](https://uiround.com/questions/predict-which-color-wins-specificity-important-and-cascade-layers) | Easy | Free |
+| 7 | [Predict shallow versus deep copy results: spread, Object.assign, JSON and structuredClone](https://uiround.com/questions/predict-shallow-versus-deep-copy-results-spread-object-assign-json-and-structuredclone) | Easy | Pro |
+| 8 | [Predict prototype and class results: inheritance, shadowing, class fields and super](https://uiround.com/questions/predict-prototype-and-class-results-inheritance-shadowing-class-fields-and-super) | Easy | Pro |
+| 9 | [Predict 1 + function coercion, and override toString with an IIFE and a closure](https://uiround.com/questions/predict-1-function-coercion-and-override-tostring-with-an-iife-and-a-closure) | Easy | Pro |
+| 10 | [Predict typeof and instanceof results: null, functions, classes, wrapper objects and Symbol.hasInstance](https://uiround.com/questions/predict-typeof-and-instanceof-results-null-functions-classes-wrapper-objects-and-symbol-hasinstance) | Easy | Pro |
+| 11 | [Predict pass-by-value and pass-by-sharing results: reassigned parameters versus mutated objects](https://uiround.com/questions/predict-pass-by-value-and-pass-by-sharing-results-reassigned-parameters-versus-mutated-objects) | Easy | Pro |
+| 12 | [Predict the DOM the HTML parser builds: a self-closing script, nested paragraphs and a div inside a table](https://uiround.com/questions/predict-the-dom-the-html-parser-builds-a-self-closing-script-nested-paragraphs-and-a-div-inside-a) | Easy | Pro |
+| 13 | [Predict map versus forEach results: return values, chaining, mutation, holes and early exit](https://uiround.com/questions/predict-map-versus-foreach-results-return-values-chaining-mutation-holes-and-early-exit) | Easy | Pro |
+| 14 | [Predict which function declaration wins: duplicates, code after return and functions inside blocks](https://uiround.com/questions/predict-which-function-declaration-wins-duplicates-code-after-return-and-functions-inside-blocks) | Easy | Pro |
+| 15 | [Predict the output of loop, timer, promise, hoisting and closure snippets](https://uiround.com/questions/predict-the-output-of-loop-timer-promise-hoisting-and-closure-snippets) | Easy | Pro |
+
+**All 81 →** [All output-based questions](https://uiround.com/questions/output-based)
+
+### HTML, CSS and DOM questions
+
+Semantic markup, layouts in pure CSS, events, traversal and accessibility without a framework.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Build an accessible star-rating widget with keyboard support and a read-only mode](https://uiround.com/questions/build-an-accessible-star-rating-widget-with-keyboard-support-and-a-read-only-mode) | Easy | Free |
+| 2 | [Put the steps from typing a URL to first paint in order, and mark what blocks rendering](https://uiround.com/questions/put-the-steps-from-typing-a-url-to-first-paint-in-order-and-mark-what-blocks-rendering) | Easy | Free |
+| 3 | [Find the corresponding node in an identical DOM tree](https://uiround.com/questions/find-the-corresponding-node-in-an-identical-dom-tree) | Easy | Pro |
+| 4 | [Build a basic DOM traversal utility (DFS and BFS)](https://uiround.com/questions/build-a-basic-dom-traversal-utility-dfs-and-bfs) | Easy | Pro |
+| 5 | [Build a holy-grail layout with CSS Grid that stacks in narrow containers](https://uiround.com/questions/build-a-holy-grail-layout-with-css-grid-that-stacks-in-narrow-containers) | Easy | Pro |
+| 6 | [Check whether two DOM trees are identical](https://uiround.com/questions/check-whether-two-dom-trees-are-identical) | Easy | Pro |
+| 7 | [Implement getElementsByStyle() using computed styles](https://uiround.com/questions/implement-getelementsbystyle-using-computed-styles) | Easy | Pro |
+| 8 | [Build a chessboard that highlights both diagonals of the hovered square](https://uiround.com/questions/build-a-chessboard-that-highlights-both-diagonals-of-the-hovered-square) | Easy | Pro |
+| 9 | [Build a stopwatch with laps that never drifts](https://uiround.com/questions/build-a-stopwatch-with-laps-that-never-drifts) | Easy | Pro |
+| 10 | [Center an element horizontally and vertically five ways](https://uiround.com/questions/center-an-element-horizontally-and-vertically-five-ways) | Easy | Pro |
+| 11 | [Get the unique tag names and the height of a DOM tree, recursively and iteratively](https://uiround.com/questions/get-the-unique-tag-names-and-the-height-of-a-dom-tree-recursively-and-iteratively) | Easy | Pro |
+| 12 | [Generate a table numbered in column snake order with generateTable(rows, columns)](https://uiround.com/questions/generate-a-table-numbered-in-column-snake-order-with-generatetable-rows-columns) | Easy | Pro |
+| 13 | [Write jQuery-style css() getters and setters and a contains() that walks parentNode](https://uiround.com/questions/write-jquery-style-css-getters-and-setters-and-a-contains-that-walks-parentnode) | Easy | Pro |
+| 14 | [Re-implement classList.contains, add, remove and toggle by parsing the class attribute](https://uiround.com/questions/re-implement-classlist-contains-add-remove-and-toggle-by-parsing-the-class-attribute) | Easy | Pro |
+| 15 | [Build a modal dialog in plain JavaScript: Escape, backdrop clicks, focus return and scroll lock](https://uiround.com/questions/build-a-modal-dialog-in-plain-javascript-escape-backdrop-clicks-focus-return-and-scroll-lock) | Easy | Pro |
+
+**All 106 →** [HTML and CSS](all-questions/html-css.md) · [Browser and DOM](all-questions/dom-fundamentals.md)
+
+### Browser, network and performance questions
+
+Fetch wrappers, caching, workers, routers, Web Vitals and secure messaging.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Implement an analytics SDK with event batching and sendBeacon fallback](https://uiround.com/questions/implement-an-analytics-sdk-with-event-batching-and) | Medium | Free |
+| 2 | [Work out when scripts run: classic, async, defer, module and inline scripts against the parser](https://uiround.com/questions/work-out-when-scripts-run-classic-async-defer-module-and-inline-scripts-against-the-parser) | Medium | Free |
+| 3 | [Implement browser storage with TTL and schema-version migration](https://uiround.com/questions/implement-browser-storage-with-ttl-and-schema-version) | Medium | Pro |
+| 4 | [Build a lazy image loader using IntersectionObserver](https://uiround.com/questions/build-a-lazy-image-loader-using-intersectionobserver) | Medium | Pro |
+| 5 | [Implement a Web Worker for CPU-intensive computation](https://uiround.com/questions/implement-a-web-worker-for-cpu-intensive-computation) | Medium | Pro |
+| 6 | [Implement a performance monitor measuring Web Vitals and reporting metrics](https://uiround.com/questions/implement-a-performance-monitor-measuring-web-vitals-and) | Medium | Pro |
+| 7 | [Diagnose a failing CORS preflight and write the server's CORS handler](https://uiround.com/questions/diagnose-a-failing-cors-preflight-and-write-the-servers-cors-handler) | Medium | Pro |
+| 8 | [Choose Cache-Control headers for hashed assets, HTML and API responses](https://uiround.com/questions/choose-cache-control-headers-for-hashed-assets-html-and-api-responses) | Medium | Pro |
+| 9 | [Make a modal animation run at 60 fps: layout, paint and composite, will-change and reduced motion](https://uiround.com/questions/make-a-modal-animation-run-at-60-fps-layout-paint-and-composite-will-change-and-reduced-motion) | Medium | Pro |
+| 10 | [Choose resource hints for a landing page: preload, preconnect, prefetch, modulepreload and fetchpriority](https://uiround.com/questions/choose-resource-hints-for-a-landing-page-preload-preconnect-prefetch-modulepreload-and-fetchpriority) | Medium | Pro |
+| 11 | [Put the steps from clicking Post to a saved, visible comment in order, and match each failure to its fix](https://uiround.com/questions/put-the-steps-from-clicking-post-to-a-saved-visible-comment-in-order-and-match-each-failure-to-its-fix) | Medium | Pro |
+| 12 | [Implement a simplified HTML parser and DOM tree builder](https://uiround.com/questions/implement-a-simplified-html-parser-and-dom-tree-builder) | Hard | Free |
+| 13 | [Implement a fetch wrapper with timeout and AbortController](https://uiround.com/questions/implement-a-fetch-wrapper-with-timeout-and-abortcontroller) | Medium | Free |
+| 14 | [Implement request and response interceptors similar to Axios](https://uiround.com/questions/implement-request-and-response-interceptors-similar-to-axios) | Medium | Pro |
+| 15 | [Implement retry with exponential backoff and jitter](https://uiround.com/questions/implement-retry-with-exponential-backoff-and-jitter) | Medium | Free |
+
+**All 136 →** [Browser and performance](all-questions/browser-network-performance.md) · [Advanced browser and architecture](all-questions/advanced-browser-architecture.md)
+
+### TypeScript interview questions
+
+Utility types rebuilt and type-level challenges, checked by the real compiler.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Implement Pick and Omit as TypeScript utility types](https://uiround.com/questions/implement-pick-and-omit-as-typescript-utility-types) | Easy | Free |
+| 2 | [Implement Partial, Required and Readonly as mapped types](https://uiround.com/questions/implement-partial-required-and-readonly-as-mapped-types) | Easy | Free |
+| 3 | [Implement Record and use it to type a lookup table](https://uiround.com/questions/implement-record-and-use-it-to-type-a-lookup-table) | Easy | Free |
+| 4 | [Implement Exclude, Extract and NonNullable with distributive conditional types](https://uiround.com/questions/implement-exclude-extract-and-nonnullable-with-distributive-conditional-types) | Easy | Free |
+| 5 | [Implement ReturnType and Parameters with infer](https://uiround.com/questions/implement-returntype-and-parameters-with-infer) | Easy | Pro |
+| 6 | [Implement ConstructorParameters and InstanceType for classes](https://uiround.com/questions/implement-constructorparameters-and-instancetype-for-classes) | Easy | Pro |
+| 7 | [Implement ThisParameterType and OmitThisParameter](https://uiround.com/questions/implement-thisparametertype-and-omitthisparameter) | Easy | Pro |
+| 8 | [Implement Awaited: unwrap nested promises and thenables](https://uiround.com/questions/implement-awaited-unwrap-nested-promises-and-thenables) | Easy | Pro |
+| 9 | [Get the first and last element types of a tuple, and turn a tuple into a union](https://uiround.com/questions/get-the-first-and-last-element-types-of-a-tuple-and-turn-a-tuple-into-a-union) | Easy | Pro |
+| 10 | [Tuple basics at the type level: Length, Push, Unshift, Shift and Concat](https://uiround.com/questions/tuple-basics-at-the-type-level-length-push-unshift-shift-and-concat) | Easy | Pro |
+| 11 | [Implement Mutable and pick the optional and required keys of a type](https://uiround.com/questions/implement-mutable-and-pick-the-optional-and-required-keys-of-a-type) | Easy | Pro |
+| 12 | [Implement FirstChar, LastChar and Capitalize with template literal types](https://uiround.com/questions/implement-firstchar-lastchar-and-capitalize-with-template-literal-types) | Easy | Pro |
+
+**All 54 →** [TypeScript utility types](all-questions/typescript-basics.md) · [Type challenges](all-questions/typescript-types.md) · [Advanced types](all-questions/advanced-typescript-types.md)
+
+### DSA questions in JavaScript
+
+The algorithm patterns frontend loops still ask: trees, graphs, sliding windows, heaps and dynamic programming.
+
+| # | Question | Level | |
+| --: | --- | --- | --- |
+| 1 | [Find the lowest common ancestor in a BST and in a plain binary tree](https://uiround.com/questions/find-the-lowest-common-ancestor-in-a-bst-and-in-a-plain-binary-tree) | Medium | Free |
+| 2 | [Compute trapped rain water with two pointers](https://uiround.com/questions/compute-trapped-rain-water-with-two-pointers) | Medium | Free |
+| 3 | [Find the fewest meeting rooms needed for a list of meetings](https://uiround.com/questions/find-the-fewest-meeting-rooms-needed-for-a-list-of-meetings) | Medium | Pro |
+| 4 | [Decide whether you can jump to the end of an array, and the fewest jumps](https://uiround.com/questions/decide-whether-you-can-jump-to-the-end-of-an-array-and-the-fewest-jumps) | Medium | Pro |
+| 5 | [Zero every row and column that contains a zero, in place](https://uiround.com/questions/zero-every-row-and-column-that-contains-a-zero-in-place) | Medium | Pro |
+| 6 | [Order courses by their prerequisites with topological sort, and detect a cycle](https://uiround.com/questions/order-courses-by-their-prerequisites-with-topological-sort-and-detect-a-cycle) | Medium | Pro |
+| 7 | [Return the left, right, top and bottom views of a binary tree](https://uiround.com/questions/return-the-left-right-top-and-bottom-views-of-a-binary-tree) | Medium | Pro |
+| 8 | [Find the next greater element for every item, in a list and in a circular list](https://uiround.com/questions/find-the-next-greater-element-for-every-item-in-a-list-and-in-a-circular-list) | Medium | Pro |
+| 9 | [Find every unique quadruplet that sums to a target, then generalise to kSum](https://uiround.com/questions/find-every-unique-quadruplet-that-sums-to-a-target-then-generalise-to-ksum) | Medium | Pro |
+| 10 | [Implement an autocomplete search engine using a Trie](https://uiround.com/questions/implement-an-autocomplete-search-engine-using-a-trie) | Hard | Free |
+| 11 | [Solve coin change with bottom-up DP: fewest coins, number of ways and why greedy fails](https://uiround.com/questions/solve-coin-change-with-bottom-up-dp-fewest-coins-number-of-ways-and-why-greedy-fails) | Hard | Pro |
+| 12 | [Find the longest valid parentheses substring](https://uiround.com/questions/find-the-longest-valid-parentheses-substring) | Hard | Free |
+| 13 | [Check whether a string splits into dictionary words](https://uiround.com/questions/check-whether-a-string-splits-into-dictionary-words) | Medium | Pro |
+| 14 | [Find the smallest window that contains every character of another string](https://uiround.com/questions/find-the-smallest-window-that-contains-every-character-of-another-string) | Medium | Pro |
+| 15 | [Generate every permutation of an array, with and without duplicate values](https://uiround.com/questions/generate-every-permutation-of-an-array-with-and-without-duplicate-values) | Medium | Pro |
+| 16 | [Search for a word in a grid of letters with backtracking](https://uiround.com/questions/search-for-a-word-in-a-grid-of-letters-with-backtracking) | Medium | Pro |
+| 17 | [Find the product of every element except itself, without division](https://uiround.com/questions/find-the-product-of-every-element-except-itself-without-division) | Medium | Pro |
+| 18 | [Find the running median of a stream of numbers with two heaps](https://uiround.com/questions/find-the-running-median-of-a-stream-of-numbers-with-two-heaps) | Medium | Pro |
+| 19 | [Count the subarrays that sum to k with prefix sums](https://uiround.com/questions/count-the-subarrays-that-sum-to-k-with-prefix-sums) | Medium | Pro |
+| 20 | [Compute referral bonuses down a referral tree from direct and indirect referrals](https://uiround.com/questions/compute-referral-bonuses-down-a-referral-tree-from-direct-and-indirect-referrals) | Medium | Pro |
+
+**All 205 →** [Algorithms and data structures](all-questions/dsa-patterns.md)
+
+⭐ Found this list useful? **[Star the repo](https://github.com/sumitsingh4411/uiround)** so other developers find it too.
+
+<!-- questions-by-type:end -->
 
 ## Interview questions and answers by topic
 
@@ -149,7 +466,7 @@ UIRound has a read-only connector (an MCP server) at **`https://uiround.com/api/
 - **Claude skill on its own:** download [frontend-interview-prep.zip](plugins/uiround/frontend-interview-prep.zip) and upload it under Customize → Skills.
 - **Claude Code:** `claude mcp add --transport http uiround https://uiround.com/api/mcp`, or install the plugin, which adds the connector and a frontend-interview skill:
   ```
-  /plugin marketplace add sumitsingh4411/uiround-interview-prep
+  /plugin marketplace add sumitsingh4411/uiround
   /plugin install uiround@uiround
   ```
 - **ChatGPT, Cursor, VS Code and other MCP clients:** add a remote MCP server with the URL `https://uiround.com/api/mcp` (Streamable HTTP, no sign-in).
@@ -555,16 +872,16 @@ Closures, `this`, the event loop and microtasks, promises and async/await, proto
 
 Open an issue. Pick the form that fits and it will ask for what we need:
 
-- [Report a bug](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=bug-report.yml): something on the site is broken or looks wrong.
-- [Report a mistake in a question](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml): a wrong answer, a failing test, a typo or an unclear problem.
-- [Request a feature](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=feature-request.yml): something you want the site to do.
-- [Request a question or topic](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=question-request.yml): a question you were asked, or a topic we should cover.
+- [Report a bug](https://github.com/sumitsingh4411/uiround/issues/new?template=bug-report.yml): something on the site is broken or looks wrong.
+- [Report a mistake in a question](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml): a wrong answer, a failing test, a typo or an unclear problem.
+- [Request a feature](https://github.com/sumitsingh4411/uiround/issues/new?template=feature-request.yml): something you want the site to do.
+- [Request a question or topic](https://github.com/sumitsingh4411/uiround/issues/new?template=question-request.yml): a question you were asked, or a topic we should cover.
 
 Payment, account or privacy problems should not go in a public issue. Email [sumitsinghfrontend@gmail.com](mailto:sumitsinghfrontend@gmail.com) instead.
 
 ## Share a question or your interview experience
 
-Were you asked a frontend question that isn't here, or did you just finish an interview? Email [sumitsinghfrontend@gmail.com](mailto:sumitsinghfrontend@gmail.com) with the question, or with how the interview went: the company, the role, each round and what was asked. You can also use the [question request form](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=question-request.yml) if you are happy to share it publicly. We never publish your name unless you ask us to.
+Were you asked a frontend question that isn't here, or did you just finish an interview? Email [sumitsinghfrontend@gmail.com](mailto:sumitsinghfrontend@gmail.com) with the question, or with how the interview went: the company, the role, each round and what was asked. You can also use the [question request form](https://github.com/sumitsingh4411/uiround/issues/new?template=question-request.yml) if you are happy to share it publicly. We never publish your name unless you ask us to.
 
 ## Free and Pro
 
@@ -576,7 +893,7 @@ Were you asked a frontend question that isn't here, or did you just finish an in
 
 If this helped you, a star helps other people find it, and so does sharing it with a friend who is preparing.
 
-[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x)](https://x.com/intent/post?text=UIRound%3A%20frontend%20interview%20questions%20and%20answers%2C%20with%20real%20tests&url=https%3A%2F%2Fgithub.com%2Fsumitsingh4411%2Fuiround-interview-prep)
-[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fsumitsingh4411%2Fuiround-interview-prep)
-[![Share on WhatsApp](https://img.shields.io/badge/share%20on-WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/?text=UIRound%3A%20frontend%20interview%20questions%20and%20answers%2C%20with%20real%20tests%3A%20https%3A%2F%2Fgithub.com%2Fsumitsingh4411%2Fuiround-interview-prep)
+[![Share on X](https://img.shields.io/badge/share%20on-X-000000?style=for-the-badge&logo=x)](https://x.com/intent/post?text=UIRound%3A%20frontend%20interview%20questions%20and%20answers%2C%20with%20real%20tests&url=https%3A%2F%2Fgithub.com%2Fsumitsingh4411%2Fuiround)
+[![Share on LinkedIn](https://img.shields.io/badge/share%20on-LinkedIn-0a66c2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fsumitsingh4411%2Fuiround)
+[![Share on WhatsApp](https://img.shields.io/badge/share%20on-WhatsApp-25d366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/?text=UIRound%3A%20frontend%20interview%20questions%20and%20answers%2C%20with%20real%20tests%3A%20https%3A%2F%2Fgithub.com%2Fsumitsingh4411%2Fuiround)
 

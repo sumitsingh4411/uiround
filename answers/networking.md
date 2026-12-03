@@ -110,4 +110,4 @@ The TCP three-way handshake is how a client and server open a connection before 
 
 [Read the full answer](https://uiround.com/answers/what-happens-in-the-tcp-three-way-handshake)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

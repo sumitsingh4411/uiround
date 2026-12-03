@@ -60,4 +60,4 @@ Failed loads must not be cached. If `set`, `delete` or `clear` happens during a 
 
 The full answer is free on UIRound: [Implement a concurrency-safe async cache with TTL](https://uiround.com/questions/implement-a-concurrency-safe-async-cache-with-ttl). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%2054%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%2054%5D%20).

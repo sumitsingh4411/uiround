@@ -44,4 +44,4 @@ Expect questions on failure and drift: a remote that fails to load, version mism
 
 The full answer is free on UIRound: [Design a micro-frontend shell with independent deployment and shared dependency versioning](https://uiround.com/questions/design-a-micro-frontend-shell-with-independent-deployment). It has a complete design walkthrough, the rubric interviewers score against, and follow-up questions with model answers.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20128%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20128%5D%20).

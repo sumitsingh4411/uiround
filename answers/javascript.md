@@ -262,4 +262,4 @@ In Node.js, `process.nextTick` callbacks run as soon as the current operation fi
 
 [Read the full answer](https://uiround.com/answers/what-are-weakmap-and-weakset-used-for)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

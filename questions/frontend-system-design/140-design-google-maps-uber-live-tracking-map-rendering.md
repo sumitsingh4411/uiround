@@ -42,4 +42,4 @@ Trade-offs to cover: rendering slightly behind real time for smoothness, out-of-
 
 The full answer is free on UIRound: [Design Google Maps/Uber live tracking: map rendering, location updates, smoothing, and state synchronization](https://uiround.com/questions/design-google-maps-uber-live-tracking-map-rendering). It has a complete design walkthrough, the rubric interviewers score against, and follow-up questions with model answers.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20140%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20140%5D%20).

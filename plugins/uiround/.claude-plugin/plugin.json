@@ -4,6 +4,6 @@
   "description": "Frontend interview practice from UIRound: search 1,400+ questions, concept answers and 570+ company interview guides, read their free content, and get links to solve each question against tests at uiround.com.",
   "author": { "name": "UIRound", "url": "https://uiround.com" },
   "homepage": "https://uiround.com",
-  "repository": "https://github.com/sumitsingh4411/uiround-interview-prep",
+  "repository": "https://github.com/sumitsingh4411/uiround",
   "keywords": ["frontend", "interview", "javascript", "react", "typescript", "system-design", "machine-coding", "mcp"]
 }

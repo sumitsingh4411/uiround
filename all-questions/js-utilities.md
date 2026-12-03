@@ -153,6 +153,10 @@ debounce, throttle, curry, deep clone, LRU — the utility belt of senior rounds
 | [Rewrite imports like the Vite dev server: bare specifiers to pre-bundled deps, ?import on assets](https://uiround.com/questions/rewrite-imports-like-the-vite-dev-server-bare-specifiers-to-pre-bundled-deps-import-on-assets) | Medium | Coding | 40 min | Pro |
 | [Implement Svelte stores: writable, readable and derived with start/stop, async set and get](https://uiround.com/questions/implement-svelte-stores-writable-readable-and-derived-with-start-stop-async-set-and-get) | Medium | Coding | 40 min | Pro |
 | [Build Next.js App Router routing from files: dynamic and catch-all segments, route groups and conflicts](https://uiround.com/questions/build-next-js-app-router-routing-from-files-dynamic-and-catch-all-segments-route-groups-and-conflicts) | Medium | Coding | 40 min | Pro |
+| [Read n characters from a source that only returns four at a time, keeping the leftovers between calls](https://uiround.com/questions/read-n-characters-from-a-source-that-only-returns-four-at-a-time) | Medium | Coding | 25 min | Pro |
+| [Turn an array of nested objects into a table: dotted column paths, sorted headers and blanks for missing values](https://uiround.com/questions/turn-an-array-of-nested-objects-into-a-table-with-sorted-dotted-column-paths) | Medium | Coding | 25 min | Pro |
+| [Build an EMI calculator: monthly payment, amortization schedule and exact rounding to the paisa](https://uiround.com/questions/build-an-emi-calculator-monthly-payment-amortization-schedule-and-exact-rounding-to-the-paisa) | Medium | Coding | 30 min | Pro |
+| [Build an ObservableMap that emits set, delete and clear events to its listeners](https://uiround.com/questions/build-an-observablemap-that-emits-set-delete-and-clear-events-to-its-listeners) | Medium | Coding | 35 min | Pro |
 
 ---
 

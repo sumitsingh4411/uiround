@@ -58,4 +58,4 @@ Whitespace means more than spaces. Tabs and newlines must go too, and a string m
 
 The full answer is free on UIRound: [Implement TrimLeft, TrimRight and Trim for string literal types](https://uiround.com/questions/implement-trimleft-trimright-and-trim-for-string-literal-types). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%20933%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%20933%5D%20).

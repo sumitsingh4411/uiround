@@ -226,4 +226,4 @@ React Fiber is the reconciliation engine introduced in React 16 and still used t
 
 [Read the full answer](https://uiround.com/answers/what-is-react-fiber)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

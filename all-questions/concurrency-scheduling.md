@@ -32,6 +32,7 @@ Pools, queues, rate limiters and batching with bounded concurrency. Every questi
 | [Build a resource pool: acquire() and release() with a maximum size, a wait queue and timeouts](https://uiround.com/questions/build-a-resource-pool-acquire-and-release-with-a-maximum-size-a-wait-queue-and-timeouts) | Medium | Coding | 50 min | Pro |
 | [Build Vue's update scheduler: queueJob dedupe, id-sorted flushes, post-flush callbacks and nextTick](https://uiround.com/questions/build-vues-update-scheduler-queuejob-dedupe-id-sorted-flushes-post-flush-callbacks-and-nexttick) | Medium | Coding | 40 min | Pro |
 | [Build RxJS time operators on a virtual scheduler: debounceTime, throttleTime, delay and takeUntil](https://uiround.com/questions/build-rxjs-time-operators-on-a-virtual-scheduler-debouncetime-throttletime-delay-and-takeuntil) | Medium | Coding | 40 min | Pro |
+| [Build a throttled query batcher: send the first key at once, then batch the rest per window](https://uiround.com/questions/build-a-throttled-query-batcher-send-the-first-key-at-once-then-batch-the-rest-per-window) | Medium | Coding | 35 min | Pro |
 
 ---
 

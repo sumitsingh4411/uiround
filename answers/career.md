@@ -42,4 +42,4 @@ Pick a real, work-related disagreement where both sides had reasonable views, su
 
 [Read the full answer](https://uiround.com/answers/how-do-you-answer-tell-me-about-a-disagreement-with-a-teammate)
 
-[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml)
+[All topics](../README.md#interview-questions-and-answers-by-topic) · [Report a mistake](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml)

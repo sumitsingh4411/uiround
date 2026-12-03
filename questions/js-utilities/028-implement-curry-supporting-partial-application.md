@@ -61,4 +61,4 @@ Accept several arguments per call and pass extras through, return a fresh functi
 
 The full answer is free on UIRound: [Implement curry() supporting partial application](https://uiround.com/questions/implement-curry-supporting-partial-application). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%2028%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%2028%5D%20).

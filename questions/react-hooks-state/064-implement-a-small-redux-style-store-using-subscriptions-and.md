@@ -85,4 +85,4 @@ Notify from a copy of the listener list, so subscribing or unsubscribing mid-dis
 
 The full answer is free on UIRound: [Implement a small Redux-style store using subscriptions and reducers](https://uiround.com/questions/implement-a-small-redux-style-store-using-subscriptions-and). It has a tested solution, a step-by-step explanation, edge cases, follow-up questions with model answers, and the tests to run your own code against.
 
-Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround-interview-prep/issues/new?template=content-error.yml&title=%5BQuestion%2064%5D%20).
+Found a mistake in this question? [Report it](https://github.com/sumitsingh4411/uiround/issues/new?template=content-error.yml&title=%5BQuestion%2064%5D%20).

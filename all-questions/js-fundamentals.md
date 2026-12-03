@@ -107,6 +107,10 @@ Rebuild the core array and function methods every interviewer expects you to kno
 | [Implement Array.prototype.sort(): default string order, comparators, undefined values and holes](https://uiround.com/questions/implement-array-prototype-sort-default-string-order-comparators-undefined-values-and-holes) | Easy | Coding | 30 min | Pro |
 | [Predict quick-fire results: a detached method, a shadowed let, a shallow Object.freeze, Promise.resolve(fn) and -0](https://uiround.com/questions/predict-quick-fire-results-a-detached-method-a-shadowed-let-a-shallow-object-freeze-promise-resolve) | Easy | Output-based | 20 min | Pro |
 | [Implement Redux Toolkit's createAction() with prepare callbacks, .match() and the isAnyOf and isAllOf matchers](https://uiround.com/questions/implement-redux-toolkits-createaction-with-prepare-callbacks-match-and-the-isanyof-and-isallof) | Easy | Coding | 25 min | Pro |
+| [Write two generators: walk an array in circular jumps, and yield factorials as BigInt](https://uiround.com/questions/write-two-generators-walk-an-array-in-circular-jumps-and-yield-factorials-as-bigint) | Easy | Coding | 20 min | Pro |
+| [Implement String.prototype.repeat() with O(log n) concatenations by doubling](https://uiround.com/questions/implement-string-prototype-repeat-with-log-n-concatenations-by-doubling) | Easy | Coding | 15 min | Pro |
+| [Build an array iterator with next(), done(), peek(), reset() and for...of support](https://uiround.com/questions/build-an-array-iterator-with-next-done-peek-and-reset-that-also-works-with-for-of) | Easy | Coding | 20 min | Pro |
+| [Build a Product class that caps live instances at a changing limit and throws UserLimitExceeded](https://uiround.com/questions/build-a-product-class-that-caps-live-instances-at-a-changing-limit-and-throws-userlimitexceeded) | Easy | Coding | 20 min | Pro |
 
 ---
 
